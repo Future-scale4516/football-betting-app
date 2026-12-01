@@ -1,0 +1,57 @@
+# Refreshes data/ on GitHub's machines, so the app stays current with no laptop.
+#
+# Runs every day at 07:10 UTC, and whenever you press "Run workflow" yourself.
+# It does exactly what `python3 refresh_data.py` does on your Mac, then commits
+# data/ back to the repo — which redeploys the Streamlit app automatically.
+#
+# It uses no API key and no Odds API credits: football-data.co.uk results and
+# fixtures only. Logging prices (log_odds.py) is NOT here on purpose — that
+# spends credits and needs your key, so it stays a thing you start deliberately.
+#
+# UNKNOWN UNTIL IT RUNS: football-data.co.uk blocks some datacentre addresses
+# (it blocks Streamlit Cloud, which is why data/ is committed in the first
+# place). If it blocks GitHub's runners too, the run will fail on the download
+# step and the log will say so. Press "Run workflow" once and check.
+name: Refresh football data
+
+on:
+  schedule:
+    # 07:10 UTC daily. A few minutes past the hour on purpose: GitHub queues a
+    # lot of jobs exactly on the hour, so odd minutes start sooner.
+    - cron: "10 7 * * *"
+  workflow_dispatch:        # the "Run workflow" button
+
+permissions:
+  contents: write           # needed to commit data/ back
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Download latest results and fixtures
+        run: python refresh_data.py
+
+      - name: Commit data/ if anything changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --staged --quiet; then
+            echo "No new results or fixtures — nothing to commit."
+          else
+            git commit -m "Refresh data/ ($(date -u '+%Y-%m-%d %H:%M UTC'))"
+            git push
+            echo "Pushed. Streamlit will redeploy in a minute or so."
+          fi
