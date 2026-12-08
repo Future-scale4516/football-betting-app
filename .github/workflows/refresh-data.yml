@@ -16,13 +16,30 @@ name: Refresh football data
 
 on:
   schedule:
-    # 07:10 UTC daily. A few minutes past the hour on purpose: GitHub queues a
-    # lot of jobs exactly on the hour, so odd minutes start sooner.
-    - cron: "10 7 * * *"
+    # Every 3 hours, NOT once a day. GitHub runs scheduled workflows on a
+    # best-effort basis: it delays them under load and silently skips some.
+    # Measured on this repo with a single 07:10 daily schedule, the runs
+    # landed at 08:58, 15:52, 16:19, 16:19 and 20:42 on consecutive days,
+    # skipped 2 Dec entirely, and on 8 Dec had still not fired by 15:27 —
+    # by which time that evening's National League fixtures were published
+    # at football-data but missing from the app.
+    #
+    # Eight attempts a day means a few hours' delay no longer costs a day's
+    # fixtures. football-data's fixtures.csv is a short rolling window (often
+    # only the next 2–3 days), so catching it soon after it updates matters
+    # more than catching it at a tidy time. Runs take ~2 minutes and Actions
+    # minutes are free on public repositories.
+    - cron: "17 */3 * * *"
   workflow_dispatch:        # the "Run workflow" button
 
 permissions:
   contents: write           # needed to commit data/ back
+
+# Never let two refreshes run at once: both would commit to main and the
+# second would fail to push.
+concurrency:
+  group: refresh-data
+  cancel-in-progress: false
 
 jobs:
   refresh:
@@ -52,6 +69,12 @@ jobs:
             echo "No new results or fixtures — nothing to commit."
           else
             git commit -m "Refresh data/ ($(date -u '+%Y-%m-%d %H:%M UTC'))"
-            git push
+            # Someone may have pushed while this run was downloading. Rebase
+            # onto whatever is there and try again rather than failing.
+            git push || {
+              echo "Push rejected — rebasing onto the latest main and retrying."
+              git pull --rebase origin main
+              git push
+            }
             echo "Pushed. Streamlit will redeploy in a minute or so."
           fi
