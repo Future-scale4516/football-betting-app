@@ -614,13 +614,24 @@ def _forecast_fixtures(league, model, fixtures):
 # average of the UK books).
 ODDS_REGIONS = "uk,eu"
 SHARP_BOOK = "pinnacle"
-# Books you can actually bet at from the UK; the displayed price is the best of
-# these. Edit freely: a book missing here just isn't shopped, it never breaks.
+# Betting EXCHANGES are excluded outright. Their quoted price is before
+# commission (roughly 2% on the football markets at Smarkets, Betfair and
+# Matchbook), so they win a best-price comparison by not charging the margin
+# up front, and the figure shown would flatter every card. On the first
+# logged sweep — 343 prices, 49 fixtures — exchanges took 76% of the
+# best-price slots, which is the distortion, not a coincidence.
+EXCHANGES = {"betfair_ex_uk", "matchbook", "smarkets", "betdaq"}
+
+# Traditional UK bookmakers, keys taken from The Odds API's own UK bookmaker
+# table rather than guessed. (An earlier hand-written list had "bet365",
+# "betuk", "spreadex", "10bet" and "livescorebet_uk", none of which are real
+# keys in the uk region, and omitted betfred_uk and betano_uk entirely — so
+# those books were silently never shopped.)
 BETTABLE_BOOKS = {
-    "bet365", "williamhill", "ladbrokes_uk", "coral", "paddypower", "skybet",
-    "betvictor", "betfair_sb_uk", "betfair_ex_uk", "unibet_uk", "boylesports",
-    "betway", "sport888", "virginbet", "livescorebet_uk", "leovegas", "grosvenor",
-    "matchbook", "smarkets", "casumo", "betuk", "spreadex", "10bet", "ladbrokes",
+    "sport888", "betano_uk", "betfair_sb_uk", "betfred_uk", "betvictor",
+    "betway", "boylesports", "casumo", "coral", "grosvenor", "ladbrokes_uk",
+    "leovegas", "livescorebet", "paddypower", "skybet", "unibet_uk",
+    "virginbet", "williamhill",
 }
 
 
@@ -650,12 +661,18 @@ def _quote(event, market_key, name_map, line=None):
     if not books:
         return None
 
-    bettable = {k: v for k, v in books.items() if k in BETTABLE_BOOKS and k != SHARP_BOOK}
-    if not bettable:                              # whitelist missed everything
-        bettable = {k: v for k, v in books.items() if k != SHARP_BOOK}
-    only_sharp = not bettable                     # nobody else prices it
-    if only_sharp:
-        bettable = {f"{k} (benchmark only)": v for k, v in books.items()}
+    # Exchanges never count, at any step. Small leagues are often priced by
+    # nobody on the UK list, so fall back to any other non-exchange book
+    # (its name is shown on the card) rather than showing no price at all.
+    no_ex = {k: v for k, v in books.items() if k not in EXCHANGES}
+    bettable = {k: v for k, v in no_ex.items()
+                if k in BETTABLE_BOOKS and k != SHARP_BOOK}
+    if not bettable:
+        bettable = {k: v for k, v in no_ex.items() if k != SHARP_BOOK}
+    if not bettable:                              # only the sharp book prices it
+        bettable = {f"{k} (benchmark only)": v for k, v in no_ex.items()}
+    if not bettable:                              # exchanges only — no price
+        return None
 
     if SHARP_BOOK in books:
         fair = devig(*[books[SHARP_BOOK][k] for k in order])
