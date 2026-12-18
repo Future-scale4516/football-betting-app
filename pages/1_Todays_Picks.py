@@ -117,14 +117,15 @@ tab_match, tab_btts, tab_o25, tab_o15 = st.tabs(
 # ------------------------------------------------------------- Match Result
 with tab_match:
     st.caption(
-        "Model probability vs de-vigged market probability. The colours show "
-        "**where the model disagrees with the bookmakers, not where the value "
-        "is**: in a September check the flagged disagreements lost money "
-        "(about -7% ROI) and the market was the more accurate forecast. "
-        "🟢 strong disagreement · 🟡 disagreement · 🔵 check manually "
-        "(very large gap, a provisionally-seeded team, or an untested model "
-        "such as the cross-league one used for UEFA nights) · ⚪ in line with "
-        "the market · 📊 the bookmakers' own probability, no model behind it. "
+        "Model probability vs de-vigged market probability. **Match Result no "
+        "longer gets green or amber** — every row here is 🔵 check. Across "
+        "1,244 backtested games (12 Sep – 15 Dec) flagged 1X2 picks lost 16.6% "
+        "at a 5% edge and 20.1% at 8%, against 7.6% for betting blind: the "
+        "bigger the model's disagreement, the worse the bet did. The numbers "
+        "are still here to sort and compare by — they just aren't tips. "
+        "Colours remain on the Over/Under tabs, the only market not "
+        "demonstrably losing. ⚪ in line with the market · 📊 the bookmakers' "
+        "own probability, no model behind it. "
         "In a UEFA game the model takes **who wins from the market** and only "
         "the goals from its own ratings, so a 1X2 gap there is just the draw "
         "rate — the BTTS and Over/Under numbers are the real model view."

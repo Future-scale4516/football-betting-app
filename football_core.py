@@ -181,13 +181,52 @@ TIER_NAME = {"green": "strong disagreement", "amber": "disagreement",
              "market": "market"}
 TIER_ICON = {"green": "🟢", "amber": "🟡", "verify": "🔵", "red": "⚪", "market": "📊"}
 
-# BTTS rows are pinned to this tier even when a real price is fetched, so a
-# market with no demonstrated skill can never reach Suggested Bets (which
-# takes green/amber legs only). Backtest, 804 domestic games: the model's
-# BTTS scored 0.682 log loss against 0.6816 for simply predicting the league
-# average, and 0.676 for the market-implied figure. Set to None to let the
-# normal traffic lights apply.
-BTTS_TIER = "verify"
+# WHICH MARKETS GET A TRAFFIC LIGHT
+#
+# A green or amber badge reads as "bet this" however the caption is worded,
+# and it is the only thing Suggested Bets will build an accumulator from
+# (green/amber legs only). So a market earns colours by evidence, and keeps
+# them only while the evidence holds. Everything else is pinned to blue
+# "check": still shown, still sortable, but never a recommendation and never
+# an accumulator leg.
+#
+# Backtest, 1,244 domestic games, 12 Sep - 15 Dec 2026 (backtest.py):
+#
+#   1X2      ROI fell as the claimed edge rose, at the BEST price any book
+#            offered: -3.6% at any edge (1,865 bets), -9.3% at 3%+,
+#            -16.6% at 5%+ (685), -20.1% at 8%+ (328). Betting blind costs
+#            -7.6% (the margin), so a flagged 1X2 was about twice as bad as
+#            picking at random. The 5% and 8% buckets clear their error bars
+#            and the gradient is clean, so this is a signal pointing the
+#            wrong way, not noise. Best blend weight against the market: 0.
+#
+#   O/U 2.5  Flat and near break-even: -0.9% at any edge, -0.1% at 3%+,
+#            -5.3% at 5%+, all inside +/-7-10%. Blend weight tuned only on
+#            games to 17 Oct then tested untouched on the 808 after beat the
+#            market (0.6694 vs 0.6701). The model also edges the market on
+#            O/U in League Two, the Premier League and League One. Thin, but
+#            it is the only market not demonstrably losing.
+#
+#   O/U 1.5  Untested against a price — football-data publishes no 1.5 line.
+#            Colours allowed because it comes from the same goals model as
+#            O/U 2.5, and it beats the base rate (0.5049 vs 0.5083).
+#
+#   BTTS     0.6804 against 0.6822 for predicting the league average.
+#            Marginal at best, and never beat the market-implied figure
+#            (0.676). A real price is now fetched (fetch_btts), but for line
+#            shopping and CLV, not because the model has a view worth taking.
+#
+# Re-run backtest.py and move markets in or out as the evidence changes.
+TIERED_MARKETS = ("O/U 2.5", "O/U 1.5")
+
+UNTIERED_REASON = {
+    "1X2": ("Shown as check, not a tip: across 1,244 backtested games, flagged "
+            "1X2 picks lost 16.6% at a 5% edge and 20.1% at 8%, against 7.6% "
+            "for betting blind — the bigger the gap, the worse it did."),
+    "BTTS": ("Shown as check, not a tip: the model's BTTS has never beaten "
+             "predicting the league average. Use the price to decide where to "
+             "bet, not whether to."),
+}
 
 
 def market_label(market: str, selection: str) -> str:
@@ -722,6 +761,10 @@ def _evaluate(fixture, league, markets, odds_data, seeded, kickoff=None, started
                     reason = f"{seeded} — compare with the bookmaker price"
                 else:
                     reason = f"Provisionally-seeded team — {seeded}"
+            elif market not in TIERED_MARKETS:
+                tier = "verify"
+                sep = "" if not reason or reason.rstrip()[-1] in ".!?" else "."
+                reason = f"{reason.rstrip()}{sep} {UNTIERED_REASON[market]}".strip()
             else:
                 band = "O/U 2.5" if market.startswith("O/U") else market
                 tier = classify(band, edge) if status == "ok" else "verify"
@@ -786,12 +829,13 @@ def _evaluate(fixture, league, markets, odds_data, seeded, kickoff=None, started
         # disagreement here is far more likely to be model noise than value.
         # The price earns its credits by showing WHERE to bet and by giving
         # CLV something to measure, not by being a tip.
-        # If BTTS ever earns its keep in a backtest, change BTTS_TIER to None
-        # and the normal traffic lights take over.
+        # If BTTS ever earns its keep in a backtest, add it to
+        # TIERED_MARKETS and the normal traffic lights take over.
         fair = btts_q["_fair"]
         for sel, key, mp, fp in (("Yes", "yes", b["yes"], fair[0]),
                                  ("No", "no", b["no"], fair[1])):
-            tier = BTTS_TIER or classify("BTTS", mp - fp)
+            tier = ("verify" if "BTTS" not in TIERED_MARKETS
+                    else classify("BTTS", mp - fp))
             rows.append({
                 "league": league, "fixture": fixture, "market": "BTTS",
                 "selection": sel, "model_prob": mp, "market_prob": fp,
