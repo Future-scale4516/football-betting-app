@@ -408,7 +408,11 @@ def kickoff_sort_key(kickoff):
         return (1, 0)
 
 
+@st.cache_data(ttl=900, show_spinner=False)
 def fetch_odds(sport_key: str):
+    """Cached because one call returns a league's WHOLE upcoming fixture list
+    and callers then filter it by date. Logging three days used to make three
+    identical paid calls per league and throw most of each away."""
     url = ODDS_BASE_URL.format(key=sport_key)
     # NOTE: "btts" is NOT valid on this bulk endpoint — the Odds API serves
     # Both Teams To Score only via /events/{id}/odds, one call per fixture.

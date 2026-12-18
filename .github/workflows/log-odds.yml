@@ -1,0 +1,79 @@
+# Logs bookmaker prices to data/odds_log.csv so closing-line value can be
+# measured. This is the only measurement that can say whether the model works
+# on a useful timescale: detecting a +3% ROI edge needs roughly 4,300 bets,
+# detecting +1% average CLV needs 60-150.
+#
+# It ran as a local script for five weeks and never once executed, because it
+# depended on remembering to run it. Hence this.
+#
+# COST. log_odds.py decides for itself whether a sweep is due, reading kickoff
+# times from the free /events endpoint first — so most firings cost nothing at
+# all. A sweep that does happen costs roughly 44 credits for the bulk odds
+# calls plus 2 per fixture for BTTS: about 200 over a busy 3-day window.
+# Expect two or three sweeps on a matchday and none on an empty one.
+#
+# If that is more than you want:
+#   - change "3" below to "2" (narrower window, fewer fixtures per sweep)
+#   - set BTTS_REGIONS = "uk" in football_core.py (halves the BTTS half)
+#   - raise MIN_GAP_HOURS in log_odds.py (fewer sweeps)
+name: Log odds for CLV
+
+on:
+  schedule:
+    # Every 3 hours at :47 — offset from the data refresh at :17 so the two
+    # don't try to commit at the same moment. GitHub delays scheduled runs
+    # under load, which is survivable here: the gate just sweeps on the next
+    # firing instead.
+    - cron: "47 */3 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Sweep even if the gate says it isn't due"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: log-odds
+  cancel-in-progress: false
+
+jobs:
+  log:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Log prices
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+        run: python log_odds.py 3 ${{ inputs.force && '--force' || '' }}
+
+      - name: Commit the log if it grew
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/odds_log.csv
+          if git diff --staged --quiet; then
+            echo "Nothing new logged."
+          else
+            git commit -m "Log odds ($(date -u '+%Y-%m-%d %H:%M UTC'))"
+            # The data refresh may have pushed while this was running.
+            git push || {
+              echo "Push rejected — rebasing onto the latest main and retrying."
+              git pull --rebase origin main
+              git push
+            }
+            echo "Pushed."
+          fi
