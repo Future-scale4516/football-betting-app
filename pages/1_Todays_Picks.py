@@ -170,7 +170,11 @@ with tab_match:
 with tab_btts:
     st.caption(
         "Ranked by how likely the model thinks BTTS is, highest first — "
-        "Yes only, since that's what you'd actually stake."
+        "Yes only, since that's what you'd actually stake. The price shown is "
+        "the best across UK books, fetched per fixture. These stay on 🔵 check "
+        "whatever the gap: across 804 backtested games the model's BTTS was no "
+        "better than predicting the league average, so use the price to decide "
+        "**where** to bet, not whether to."
     )
     btts = rows[(rows["market"] == "BTTS") & (rows["selection"] == "Yes")]
 

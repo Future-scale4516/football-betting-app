@@ -181,6 +181,14 @@ TIER_NAME = {"green": "strong disagreement", "amber": "disagreement",
              "market": "market"}
 TIER_ICON = {"green": "🟢", "amber": "🟡", "verify": "🔵", "red": "⚪", "market": "📊"}
 
+# BTTS rows are pinned to this tier even when a real price is fetched, so a
+# market with no demonstrated skill can never reach Suggested Bets (which
+# takes green/amber legs only). Backtest, 804 domestic games: the model's
+# BTTS scored 0.682 log loss against 0.6816 for simply predicting the league
+# average, and 0.676 for the market-implied figure. Set to None to let the
+# normal traffic lights apply.
+BTTS_TIER = "verify"
+
 
 def market_label(market: str, selection: str) -> str:
     """One combined label per market+selection, e.g. 'Match Winner - Home',
@@ -363,9 +371,9 @@ def kickoff_sort_key(kickoff):
 
 def fetch_odds(sport_key: str):
     url = ODDS_BASE_URL.format(key=sport_key)
-    # NOTE: "btts" is NOT valid on this bulk endpoint — the Odds API only
-    # serves Both Teams To Score via /events/{id}/odds, which costs one call
-    # per fixture. So BTTS below is model-only (no market price, no edge).
+    # NOTE: "btts" is NOT valid on this bulk endpoint — the Odds API serves
+    # Both Teams To Score only via /events/{id}/odds, one call per fixture.
+    # fetch_btts() below does that separately.
     params = {"apiKey": require_api_key(), "regions": ODDS_REGIONS,
               "markets": "h2h,totals", "oddsFormat": "decimal"}
     try:
@@ -375,6 +383,52 @@ def fetch_odds(sport_key: str):
     if resp.status_code != 200:
         return [], f"Odds API {resp.status_code}: {resp.text[:120]}"
     return resp.json(), None
+
+
+# Both Teams To Score lives on the per-event endpoint only, so it costs one
+# call per fixture instead of one per league. Each call is
+# [markets] x [regions] = 1 x len(ODDS_REGIONS) credits, so a 50-fixture
+# Saturday is ~100 credits at "uk,eu" — fine on a 20k plan, and the 15-minute
+# cache below means reloading the page inside that window is free.
+#
+# Set BTTS_REGIONS = "uk" to halve it. You would lose Pinnacle as the de-vig
+# benchmark for BTTS (the UK average is used instead); the best price you are
+# shown is a UK book either way.
+BTTS_EVENT_URL = "https://api.the-odds-api.com/v4/sports/{key}/events/{eid}/odds/"
+BTTS_REGIONS = None        # None = follow ODDS_REGIONS (defined further down)
+
+
+@st.cache_data(ttl=900, show_spinner=False)
+def fetch_btts(sport_key: str, event_ids: tuple):
+    """{event_id: event_dict} for the btts market, one request per fixture.
+
+    A fixture no bookmaker prices yet is simply absent from the result —
+    that is normal for small leagues and for games days away, and the caller
+    falls back to the implied figure. Returns (by_id, notes).
+    """
+    by_id, failed = {}, []
+    for eid in event_ids:
+        try:
+            resp = requests.get(
+                BTTS_EVENT_URL.format(key=sport_key, eid=eid),
+                params={"apiKey": require_api_key(),
+                        "regions": BTTS_REGIONS or ODDS_REGIONS,
+                        "markets": "btts", "oddsFormat": "decimal"},
+                timeout=20)
+        except Exception:
+            failed.append(eid)
+            continue
+        if resp.status_code != 200:
+            failed.append(eid)
+            continue
+        data = resp.json()
+        if data.get("bookmakers"):
+            by_id[eid] = data
+    notes = []
+    if failed:
+        notes.append(f"BTTS price unavailable for {len(failed)} fixture(s) — "
+                     "those fall back to the implied figure.")
+    return by_id, notes
 
 
 @st.cache_data(ttl=900, show_spinner=False)
@@ -580,6 +634,8 @@ def _sel_key(market, selection):
     """Row selection label -> the key used inside a _quote() dict."""
     if market == "1X2":
         return {"Home": "home", "Draw": "draw", "Away": "away"}.get(selection)
+    if market == "BTTS":
+        return selection.lower()          # "Yes"/"No" -> "yes"/"no"
     return "over" if selection.startswith("Over") else "under"
 
 
@@ -714,6 +770,7 @@ def _evaluate(fixture, league, markets, odds_data, seeded, kickoff=None, started
     # the model was no better than simply predicting the average). So these
     # rows are never green: the comparison is for information, not a tip.
     b = markets["BTTS"]
+    btts_q = odds_data.get("btts")
     t25 = odds_data.get("totals_2.5")
     implied = None
     if h2h and t25:
@@ -721,7 +778,34 @@ def _evaluate(fixture, league, markets, odds_data, seeded, kickoff=None, started
             implied = implied_btts(h2h["_fair"][0], h2h["_fair"][1], t25["_fair"][0])
         except Exception:
             implied = None
-    if implied is not None:
+
+    if btts_q:
+        # A real, bettable price (fetch_btts). The gap is still capped at
+        # "check" rather than going green: on 804 backtested games the model's
+        # BTTS was no better than predicting the league average, so a big
+        # disagreement here is far more likely to be model noise than value.
+        # The price earns its credits by showing WHERE to bet and by giving
+        # CLV something to measure, not by being a tip.
+        # If BTTS ever earns its keep in a backtest, change BTTS_TIER to None
+        # and the normal traffic lights take over.
+        fair = btts_q["_fair"]
+        for sel, key, mp, fp in (("Yes", "yes", b["yes"], fair[0]),
+                                 ("No", "no", b["no"], fair[1])):
+            tier = BTTS_TIER or classify("BTTS", mp - fp)
+            rows.append({
+                "league": league, "fixture": fixture, "market": "BTTS",
+                "selection": sel, "model_prob": mp, "market_prob": fp,
+                "odds": btts_q[key], "edge": mp - fp, "tier": tier,
+                "reason": (f"Best BTTS price {btts_q[key]:.2f} at "
+                           f"{btts_q['_book'].get(key)}, against the de-vigged "
+                           f"{btts_q['_bench']} price. The model's BTTS has not "
+                           "beaten the league average in testing, so shop the "
+                           "price — don't treat the gap as value."),
+                "kickoff": kickoff, "started": started,
+                "seeded": bool(seeded), "prob_source": "model",
+                "benchmark": btts_q["_bench"], "book": btts_q["_book"].get(key),
+            })
+    elif implied is not None:
         for sel, mp, ip in (("Yes", b["yes"], implied), ("No", b["no"], 1 - implied)):
             rows.append({
                 "league": league, "fixture": fixture, "market": "BTTS",
@@ -776,6 +860,13 @@ def run_all(target_date: date, model_only: bool = False):
             if not events:
                 continue
 
+            # One extra call per fixture, for the one market the bulk
+            # endpoint will not serve. Done after the date filter so we only
+            # pay for games actually being shown.
+            btts_by_id, btts_notes = fetch_btts(
+                cfg["odds_key"], tuple(e["id"] for e in events if e.get("id")))
+            notes.extend(f"{league}: {n}" for n in btts_notes)
+
             missing = set()
             for e in events:
                 for side in ("home_team", "away_team"):
@@ -803,6 +894,9 @@ def run_all(target_date: date, model_only: bool = False):
                 for line in (1.5, 2.5):
                     odds_data[f"totals_{line}"] = _quote(
                         e, "totals", {"Over": "over", "Under": "under"}, line=line)
+                bev = btts_by_id.get(e.get("id"))
+                odds_data["btts"] = _quote(
+                    bev, "btts", {"Yes": "yes", "No": "no"}) if bev else None
 
                 all_rows.extend(_evaluate(
                     f"{home} vs {away}", league, markets, odds_data, seeded,
@@ -855,7 +949,20 @@ def _market_rows(fixture, league, odds_data, kickoff, started):
             add(f"O/U {line}", f"Over {line}", p[0], t["over"], t)
             add(f"O/U {line}", f"Under {line}", p[1], t["under"], t)
 
-    # BTTS has no price on the bulk feed, but 1X2 + Over/Under 2.5 imply one.
+    # A real BTTS price when fetch_btts got one, otherwise the figure implied
+    # by 1X2 + Over/Under 2.5. Either way there is no model behind these rows,
+    # so they stay prob_source="market" with no edge.
+    btts_q = odds_data.get("btts")
+    if btts_q:
+        for sel, key, fp in (("Yes", "yes", btts_q["_fair"][0]),
+                             ("No", "no", btts_q["_fair"][1])):
+            add("BTTS", sel, fp, btts_q[key], btts_q)
+            rows[-1]["reason"] = (
+                f"Bookmakers' own BTTS price, de-vigged ({btts_q['_bench']}). "
+                f"Best available {btts_q[key]:.2f} at {btts_q['_book'].get(key)}. "
+                "No model behind this competition.")
+        return rows
+
     t25 = odds_data.get("totals_2.5")
     if h2h and t25:
         ph, po = h2h["_fair"], t25["_fair"]
@@ -920,15 +1027,21 @@ def _market_only_league(league, cfg, target_date):
             notes.extend(f"{league}: {n}" for n in pnotes if "no data file" not in n)
         except Exception as e:
             notes.append(f"{league}: cross-league profiles unavailable ({type(e).__name__})")
-    for e in events:
-        if _event_date(e) != target_date:
-            continue
+    today_events = [e for e in events if _event_date(e) == target_date]
+    btts_by_id, btts_notes = fetch_btts(
+        cfg["odds_key"], tuple(e["id"] for e in today_events if e.get("id")))
+    notes.extend(f"{league}: {n}" for n in btts_notes)
+
+    for e in today_events:
         kickoff, started = _event_kickoff(e)
         odds_data = {"h2h": _quote(e, "h2h", {
             e["home_team"]: "home", "Draw": "draw", e["away_team"]: "away"})}
         for line in (1.5, 2.5):
             odds_data[f"totals_{line}"] = _quote(
                 e, "totals", {"Over": "over", "Under": "under"}, line=line)
+        bev = btts_by_id.get(e.get("id"))
+        odds_data["btts"] = _quote(
+            bev, "btts", {"Yes": "yes", "No": "no"}) if bev else None
         fixture = f"{e['home_team']} vs {e['away_team']}"
 
         h2h = odds_data.get("h2h")
