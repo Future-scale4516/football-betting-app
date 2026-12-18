@@ -46,7 +46,19 @@ def preflight():
     import requests
     from env_config import ODDS_API_KEY
     if not ODDS_API_KEY:
-        print("✗ No Odds API key found. Put ODDS_API_KEY=... in the .env file in this folder.")
+        import os
+        if os.getenv("GITHUB_ACTIONS"):
+            # Streamlit Cloud's secrets and GitHub Actions' secrets are
+            # different stores. Having the key in the app does not put it here.
+            print("✗ No Odds API key in this workflow. The repo needs a secret "
+                  "named exactly ODDS_API_KEY:\n"
+                  "   GitHub → the repo → Settings → Secrets and variables → "
+                  "Actions → New repository secret.\n"
+                  "   (The key you set in Streamlit Cloud's secrets is a "
+                  "separate store and is not visible here.)")
+        else:
+            print("✗ No Odds API key found. Put ODDS_API_KEY=... in the .env "
+                  "file in this folder.")
         return False
     try:
         r = requests.get("https://api.the-odds-api.com/v4/sports/",
