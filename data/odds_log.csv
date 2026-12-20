@@ -665,3 +665,136 @@ logged_at,match_date,league,fixture,market,selection,logged_odds,market_prob,mod
 2026-12-19 12:46,2026-12-21,La Liga,Ath Bilbao vs Betis,O/U 2.5,Under 2.5,2.16,0.4326186129033922,0.40535093627780433,20:00,average of UK books,grosvenor,model
 2026-12-19 12:46,2026-12-21,La Liga,Ath Bilbao vs Betis,BTTS,Yes,1.62,0.5902857741023763,0.6232302338792017,20:00,pinnacle,betfred_uk,model
 2026-12-19 12:46,2026-12-21,La Liga,Ath Bilbao vs Betis,BTTS,No,2.38,0.4097142258976238,0.3767697661207982,20:00,pinnacle,williamhill,model
+2026-12-20 12:52,2026-12-20,Premier League,Brighton vs Ipswich,1X2,Home,1.3,0.7616526685517806,0.7116587828473427,14:00,pinnacle,sport888,model
+2026-12-20 12:52,2026-12-20,Premier League,Brighton vs Ipswich,1X2,Draw,6.1,0.1552311165457179,0.18978804255294557,14:00,pinnacle,grosvenor,model
+2026-12-20 12:52,2026-12-20,Premier League,Brighton vs Ipswich,1X2,Away,11.0,0.08311621490250155,0.09855317459971157,14:00,pinnacle,betfair_sb_uk,model
+2026-12-20 12:52,2026-12-20,Premier League,Brighton vs Ipswich,O/U 2.5,Over 2.5,1.54,0.6276049973418395,0.6144492749629278,14:00,average of UK books,betsson,model
+2026-12-20 12:52,2026-12-20,Premier League,Brighton vs Ipswich,O/U 2.5,Under 2.5,2.52,0.37239500265816056,0.3855507250370722,14:00,average of UK books,betsson,model
+2026-12-20 12:52,2026-12-20,Premier League,Brighton vs Ipswich,BTTS,Yes,2.0,0.4694944028860948,0.5113787506961259,14:00,pinnacle,betway,model
+2026-12-20 12:52,2026-12-20,Premier League,Brighton vs Ipswich,BTTS,No,1.91,0.5305055971139052,0.4886212493038741,14:00,pinnacle,paddypower,model
+2026-12-20 12:52,2026-12-20,Premier League,Sunderland vs Crystal Palace,1X2,Home,2.75,0.39463649643338844,0.43653438449321086,14:00,pinnacle,boylesports,model
+2026-12-20 12:52,2026-12-20,Premier League,Sunderland vs Crystal Palace,1X2,Draw,3.25,0.29596885359138375,0.2962565684526642,14:00,pinnacle,unibet_uk,model
+2026-12-20 12:52,2026-12-20,Premier League,Sunderland vs Crystal Palace,1X2,Away,3.2,0.3093946499752277,0.26720904705412485,14:00,pinnacle,betfred_uk,model
+2026-12-20 12:52,2026-12-20,Premier League,Sunderland vs Crystal Palace,O/U 2.5,Over 2.5,2.14,0.43798753587662187,0.46278658193833994,14:00,average of UK books,grosvenor,model
+2026-12-20 12:52,2026-12-20,Premier League,Sunderland vs Crystal Palace,O/U 2.5,Under 2.5,1.7,0.5620124641233781,0.53721341806166,14:00,average of UK books,grosvenor,model
+2026-12-20 12:52,2026-12-20,Premier League,Sunderland vs Crystal Palace,BTTS,Yes,1.95,0.4933219361042846,0.5217282993467564,14:00,pinnacle,betway,model
+2026-12-20 12:52,2026-12-20,Premier League,Sunderland vs Crystal Palace,BTTS,No,2.0,0.5066780638957153,0.47827170065324376,14:00,pinnacle,williamhill,model
+2026-12-20 12:52,2026-12-20,Premier League,Nott'm Forest vs Everton,1X2,Home,2.38,0.4183159999169084,0.41335051532927974,14:00,pinnacle,unibet_uk,model
+2026-12-20 12:52,2026-12-20,Premier League,Nott'm Forest vs Everton,1X2,Draw,3.4,0.2966163635092703,0.30754425444381833,14:00,pinnacle,grosvenor,model
+2026-12-20 12:52,2026-12-20,Premier League,Nott'm Forest vs Everton,1X2,Away,3.4,0.28506763657382134,0.2791052302269019,14:00,pinnacle,betfred_uk,model
+2026-12-20 12:52,2026-12-20,Premier League,Nott'm Forest vs Everton,O/U 2.5,Over 2.5,2.1,0.4549916457811195,0.42963892884421007,14:00,average of UK books,grosvenor,model
+2026-12-20 12:52,2026-12-20,Premier League,Nott'm Forest vs Everton,O/U 2.5,Under 2.5,1.75,0.5450083542188805,0.5703610711557899,14:00,average of UK books,leovegas,model
+2026-12-20 12:52,2026-12-20,Premier League,Nott'm Forest vs Everton,BTTS,Yes,1.82,0.5293216046914567,0.499033047278439,14:00,pinnacle,livescorebet,model
+2026-12-20 12:52,2026-12-20,Premier League,Nott'm Forest vs Everton,BTTS,No,2.1,0.4706783953085433,0.500966952721561,14:00,pinnacle,skybet,model
+2026-12-20 12:52,2026-12-20,Premier League,Arsenal vs Man United,1X2,Home,1.4,0.7261280497381474,0.633577995894353,16:30,pinnacle,betfred_uk,model
+2026-12-20 12:52,2026-12-20,Premier League,Arsenal vs Man United,1X2,Draw,5.75,0.16279436178141318,0.2284825563250068,16:30,pinnacle,grosvenor,model
+2026-12-20 12:52,2026-12-20,Premier League,Arsenal vs Man United,1X2,Away,8.0,0.11107758848043946,0.13793944778064016,16:30,pinnacle,virginbet,model
+2026-12-20 12:52,2026-12-20,Premier League,Arsenal vs Man United,O/U 2.5,Over 2.5,1.45,0.6668111323748882,0.5578869790253074,16:30,average of UK books,betsson,model
+2026-12-20 12:52,2026-12-20,Premier League,Arsenal vs Man United,O/U 2.5,Under 2.5,2.8,0.33318886762511174,0.4421130209746926,16:30,average of UK books,betsson,model
+2026-12-20 12:52,2026-12-20,Premier League,Arsenal vs Man United,BTTS,Yes,1.72,0.5450498198007209,0.5190306695114507,16:30,pinnacle,virginbet,model
+2026-12-20 12:52,2026-12-20,Premier League,Arsenal vs Man United,BTTS,No,2.2,0.45495018019927924,0.48096933048854934,16:30,pinnacle,williamhill,model
+2026-12-20 12:52,2026-12-20,Bundesliga,Freiburg vs Stuttgart,1X2,Home,2.1,0.46671738919865347,0.4671446889311978,14:30,pinnacle,unibet_uk,model
+2026-12-20 12:52,2026-12-20,Bundesliga,Freiburg vs Stuttgart,1X2,Draw,3.7,0.2613906031848955,0.23012536191871483,14:30,pinnacle,skybet,model
+2026-12-20 12:52,2026-12-20,Bundesliga,Freiburg vs Stuttgart,1X2,Away,3.5,0.27189200761645105,0.30272994915008744,14:30,pinnacle,virginbet,model
+2026-12-20 12:52,2026-12-20,Bundesliga,Freiburg vs Stuttgart,O/U 2.5,Over 2.5,1.57,0.6010800332317918,0.6566436496272456,14:30,average of UK books,leovegas,model
+2026-12-20 12:52,2026-12-20,Bundesliga,Freiburg vs Stuttgart,O/U 2.5,Under 2.5,2.3,0.3989199667682083,0.3433563503727543,14:30,average of UK books,leovegas,model
+2026-12-20 12:52,2026-12-20,Bundesliga,Freiburg vs Stuttgart,BTTS,Yes,1.53,0.6323676323676324,0.6616196527986061,14:30,pinnacle,betway,model
+2026-12-20 12:52,2026-12-20,Bundesliga,Freiburg vs Stuttgart,BTTS,No,2.7,0.3676323676323676,0.3383803472013938,14:30,pinnacle,skybet,model
+2026-12-20 12:52,2026-12-20,Bundesliga,Union Berlin vs Hoffenheim,1X2,Home,4.1,0.23604836068435855,0.3073131632125998,16:30,pinnacle,betfair_sb_uk,model
+2026-12-20 12:52,2026-12-20,Bundesliga,Union Berlin vs Hoffenheim,1X2,Draw,4.33,0.21894284804193323,0.2459675703424387,16:30,pinnacle,betway,model
+2026-12-20 12:52,2026-12-20,Bundesliga,Union Berlin vs Hoffenheim,1X2,Away,1.8,0.5450087912737082,0.44671926644496157,16:30,pinnacle,betfred_uk,model
+2026-12-20 12:52,2026-12-20,Bundesliga,Union Berlin vs Hoffenheim,O/U 2.5,Over 2.5,1.41,0.6855141920424068,0.5871793676604077,16:30,average of UK books,betsson,model
+2026-12-20 12:52,2026-12-20,Bundesliga,Union Berlin vs Hoffenheim,O/U 2.5,Under 2.5,2.95,0.31448580795759323,0.41282063233959243,16:30,average of UK books,betsson,model
+2026-12-20 12:52,2026-12-20,Bundesliga,Union Berlin vs Hoffenheim,BTTS,Yes,1.41,0.6771541950113379,0.610132597962555,16:30,pinnacle,virginbet,model
+2026-12-20 12:52,2026-12-20,Bundesliga,Union Berlin vs Hoffenheim,BTTS,No,3.0,0.3228458049886621,0.3898674020374449,16:30,pinnacle,skybet,model
+2026-12-20 12:52,2026-12-20,Bundesliga,Schalke 04 vs M'gladbach,1X2,Home,2.38,0.40141366237688886,0.3745209758533785,18:30,pinnacle,betfred_uk,model
+2026-12-20 12:52,2026-12-20,Bundesliga,Schalke 04 vs M'gladbach,1X2,Draw,3.7,0.2641424742343695,0.26253103680519585,18:30,pinnacle,skybet,model
+2026-12-20 12:52,2026-12-20,Bundesliga,Schalke 04 vs M'gladbach,1X2,Away,2.9,0.3344438633887416,0.36294798734142564,18:30,pinnacle,betfair_sb_uk,model
+2026-12-20 12:52,2026-12-20,Bundesliga,Schalke 04 vs M'gladbach,O/U 2.5,Over 2.5,1.61,0.5947084086103749,0.5279374809223043,18:30,average of UK books,grosvenor,model
+2026-12-20 12:52,2026-12-20,Bundesliga,Schalke 04 vs M'gladbach,O/U 2.5,Under 2.5,2.3,0.4052915913896252,0.4720625190776957,18:30,average of UK books,leovegas,model
+2026-12-20 12:52,2026-12-20,Bundesliga,Schalke 04 vs M'gladbach,BTTS,Yes,1.5,0.6359576909644264,0.5701344138776029,18:30,pinnacle,betfred_uk,model
+2026-12-20 12:52,2026-12-20,Bundesliga,Schalke 04 vs M'gladbach,BTTS,No,2.63,0.36404230903557355,0.4298655861223971,18:30,pinnacle,skybet,model
+2026-12-20 12:52,2026-12-20,Serie A,Fiorentina vs Bologna,1X2,Home,6.5,0.6929902551147503,0.34047510755087673,11:30,pinnacle,unibet_uk,model
+2026-12-20 12:52,2026-12-20,Serie A,Fiorentina vs Bologna,1X2,Draw,4.0,0.2287935080167298,0.24457672967263414,11:30,pinnacle,skybet,model
+2026-12-20 12:52,2026-12-20,Serie A,Fiorentina vs Bologna,1X2,Away,10.0,0.07821623686851996,0.4149481627764892,11:30,pinnacle,skybet,model
+2026-12-20 12:52,2026-12-20,Serie A,Fiorentina vs Bologna,O/U 2.5,Over 2.5,1.43,0.6624948580830934,0.4929696023246901,11:30,average of UK books,grosvenor,model
+2026-12-20 12:52,2026-12-20,Serie A,Fiorentina vs Bologna,O/U 2.5,Under 2.5,2.6,0.3375051419169067,0.5070303976753099,11:30,average of UK books,grosvenor,model
+2026-12-20 12:52,2026-12-20,Serie A,Fiorentina vs Bologna,BTTS,Yes,1.8,0.5856875778977981,0.5286442049903659,11:30,pinnacle,betway,model
+2026-12-20 12:52,2026-12-20,Serie A,Fiorentina vs Bologna,BTTS,No,2.0,0.4143124221022018,0.4713557950096341,11:30,pinnacle,skybet,model
+2026-12-20 12:52,2026-12-20,Serie A,Torino vs Cagliari,1X2,Home,2.1,0.45601332291938024,0.472337654030153,14:00,pinnacle,casumo,model
+2026-12-20 12:52,2026-12-20,Serie A,Torino vs Cagliari,1X2,Draw,3.25,0.300505520458047,0.23890348777460488,14:00,pinnacle,betfred_uk,model
+2026-12-20 12:52,2026-12-20,Serie A,Torino vs Cagliari,1X2,Away,3.9,0.2434811566225726,0.28875885819524205,14:00,pinnacle,betfair_sb_uk,model
+2026-12-20 12:52,2026-12-20,Serie A,Torino vs Cagliari,O/U 2.5,Over 2.5,2.08,0.45200434285119884,0.49732323752476854,14:00,average of UK books,leovegas,model
+2026-12-20 12:52,2026-12-20,Serie A,Torino vs Cagliari,O/U 2.5,Under 2.5,1.74,0.5479956571488012,0.5026767624752315,14:00,average of UK books,grosvenor,model
+2026-12-20 12:52,2026-12-20,Serie A,Torino vs Cagliari,BTTS,Yes,1.91,0.5147011654014756,0.5234410561282659,14:00,pinnacle,williamhill,model
+2026-12-20 12:52,2026-12-20,Serie A,Torino vs Cagliari,BTTS,No,2.0,0.4852988345985245,0.47655894387173414,14:00,pinnacle,paddypower,model
+2026-12-20 12:52,2026-12-20,Serie A,Venezia vs Monza,1X2,Home,2.4,0.3964194839317287,0.2903946229602484,14:00,pinnacle,betfred_uk,model
+2026-12-20 12:52,2026-12-20,Serie A,Venezia vs Monza,1X2,Draw,3.4,0.28894595418889185,0.20906060486250036,14:00,pinnacle,skybet,model
+2026-12-20 12:52,2026-12-20,Serie A,Venezia vs Monza,1X2,Away,3.0,0.31463456187937927,0.5005447721772512,14:00,pinnacle,betfred_uk,model
+2026-12-20 12:52,2026-12-20,Serie A,Venezia vs Monza,O/U 2.5,Over 2.5,1.83,0.5261530099695276,0.649745145858633,14:00,average of UK books,casumo,model
+2026-12-20 12:52,2026-12-20,Serie A,Venezia vs Monza,O/U 2.5,Under 2.5,2.02,0.4738469900304725,0.350254854141367,14:00,average of UK books,leovegas,model
+2026-12-20 12:52,2026-12-20,Serie A,Venezia vs Monza,BTTS,Yes,1.62,0.6039474359632462,0.641675127217561,14:00,pinnacle,williamhill,model
+2026-12-20 12:52,2026-12-20,Serie A,Venezia vs Monza,BTTS,No,2.3,0.3960525640367539,0.35832487278243896,14:00,pinnacle,skybet,model
+2026-12-20 12:52,2026-12-20,Serie A,Genoa vs Udinese,1X2,Home,2.25,0.42977260597908384,0.42335035750799294,17:00,pinnacle,betfred_uk,model
+2026-12-20 12:52,2026-12-20,Serie A,Genoa vs Udinese,1X2,Draw,3.1,0.31343377158235924,0.24590569325403017,17:00,pinnacle,skybet,model
+2026-12-20 12:52,2026-12-20,Serie A,Genoa vs Udinese,1X2,Away,3.75,0.256793622438557,0.33074394923797695,17:00,pinnacle,betfair_sb_uk,model
+2026-12-20 12:52,2026-12-20,Serie A,Genoa vs Udinese,O/U 2.5,Over 2.5,2.32,0.4033840630109574,0.48451183100280043,17:00,average of UK books,grosvenor,model
+2026-12-20 12:52,2026-12-20,Serie A,Genoa vs Udinese,O/U 2.5,Under 2.5,1.6,0.5966159369890427,0.5154881689971996,17:00,average of UK books,leovegas,model
+2026-12-20 12:52,2026-12-20,Serie A,Genoa vs Udinese,BTTS,Yes,2.0,0.47603514844894157,0.5209780222550431,17:00,pinnacle,betway,model
+2026-12-20 12:52,2026-12-20,Serie A,Genoa vs Udinese,BTTS,No,1.91,0.5239648515510584,0.47902197774495686,17:00,pinnacle,williamhill,model
+2026-12-20 12:52,2026-12-20,Serie A,Atalanta vs Napoli,1X2,Home,2.5,0.3913873550774993,0.34537687911785214,19:45,pinnacle,betfred_uk,model
+2026-12-20 12:52,2026-12-20,Serie A,Atalanta vs Napoli,1X2,Draw,3.8,0.24803212613984735,0.23295194238058098,19:45,pinnacle,skybet,model
+2026-12-20 12:52,2026-12-20,Serie A,Atalanta vs Napoli,1X2,Away,2.7,0.3605805187826534,0.42167117850156693,19:45,pinnacle,betfair_sb_uk,model
+2026-12-20 12:52,2026-12-20,Serie A,Atalanta vs Napoli,O/U 2.5,Over 2.5,1.42,0.679435107769838,0.5498255045269425,19:45,average of UK books,betsson,model
+2026-12-20 12:52,2026-12-20,Serie A,Atalanta vs Napoli,O/U 2.5,Under 2.5,2.9,0.3205648922301621,0.4501744954730576,19:45,average of UK books,betsson,model
+2026-12-20 12:52,2026-12-20,Serie A,Atalanta vs Napoli,BTTS,Yes,1.38,0.7139061018369462,0.5735476887668998,19:45,pinnacle,virginbet,model
+2026-12-20 12:52,2026-12-20,Serie A,Atalanta vs Napoli,BTTS,No,3.25,0.2860938981630538,0.4264523112331003,19:45,pinnacle,skybet,model
+2026-12-20 12:52,2026-12-20,La Liga,Rayo Vallecano vs Málaga,1X2,Home,1.52,0.6424253255617368,0.4422228148561822,13:00,pinnacle,livescorebet,model
+2026-12-20 12:52,2026-12-20,La Liga,Rayo Vallecano vs Málaga,1X2,Draw,4.5,0.20913705474720987,0.27321475100319426,13:00,pinnacle,casumo,model
+2026-12-20 12:52,2026-12-20,La Liga,Rayo Vallecano vs Málaga,1X2,Away,6.0,0.14843761969105332,0.2845624341406236,13:00,pinnacle,paddypower,model
+2026-12-20 12:52,2026-12-20,La Liga,Rayo Vallecano vs Málaga,O/U 2.5,Over 2.5,1.64,0.5893426773697761,0.5101041353975284,13:00,average of UK books,grosvenor,model
+2026-12-20 12:52,2026-12-20,La Liga,Rayo Vallecano vs Málaga,O/U 2.5,Under 2.5,2.3,0.4106573226302239,0.48989586460247153,13:00,average of UK books,leovegas,model
+2026-12-20 12:52,2026-12-20,La Liga,Rayo Vallecano vs Málaga,BTTS,Yes,1.75,0.5579985236739429,0.5541315031377526,13:00,pinnacle,betway,model
+2026-12-20 12:52,2026-12-20,La Liga,Rayo Vallecano vs Málaga,BTTS,No,2.2,0.44200147632605713,0.4458684968622474,13:00,pinnacle,skybet,model
+2026-12-20 12:52,2026-12-20,La Liga,Celta vs Ath Madrid,1X2,Home,3.85,0.24762559526394207,0.3033129712721707,15:15,pinnacle,grosvenor,model
+2026-12-20 12:52,2026-12-20,La Liga,Celta vs Ath Madrid,1X2,Draw,3.4,0.2857366827232751,0.27768505088065887,15:15,pinnacle,unibet_uk,model
+2026-12-20 12:52,2026-12-20,La Liga,Celta vs Ath Madrid,1X2,Away,2.05,0.466637722012783,0.41900197784717047,15:15,pinnacle,betfred_uk,model
+2026-12-20 12:52,2026-12-20,La Liga,Celta vs Ath Madrid,O/U 2.5,Over 2.5,2.12,0.4450744822802312,0.5008593611116411,15:15,average of UK books,leovegas,model
+2026-12-20 12:52,2026-12-20,La Liga,Celta vs Ath Madrid,O/U 2.5,Under 2.5,1.73,0.5549255177197687,0.4991406388883589,15:15,average of UK books,grosvenor,model
+2026-12-20 12:52,2026-12-20,La Liga,Celta vs Ath Madrid,BTTS,Yes,1.95,0.49463015169821456,0.5505882257851319,15:15,pinnacle,betway,model
+2026-12-20 12:52,2026-12-20,La Liga,Celta vs Ath Madrid,BTTS,No,1.95,0.5053698483017854,0.44941177421486805,15:15,pinnacle,williamhill,model
+2026-12-20 12:52,2026-12-20,La Liga,Alaves vs Elche CF,1X2,Home,1.83,0.5305067976234403,0.5393593648467434,17:30,pinnacle,coral,model
+2026-12-20 12:52,2026-12-20,La Liga,Alaves vs Elche CF,1X2,Draw,3.7,0.2641781934325459,0.25104661381611426,17:30,pinnacle,skybet,model
+2026-12-20 12:52,2026-12-20,La Liga,Alaves vs Elche CF,1X2,Away,4.6,0.20531500894401375,0.2095940213371424,17:30,pinnacle,betfair_sb_uk,model
+2026-12-20 12:52,2026-12-20,La Liga,Alaves vs Elche CF,O/U 2.5,Over 2.5,1.87,0.5065421049877008,0.5357669476272738,17:30,pinnacle,grosvenor,model
+2026-12-20 12:52,2026-12-20,La Liga,Alaves vs Elche CF,O/U 2.5,Under 2.5,1.9,0.49345789501229914,0.4642330523727261,17:30,pinnacle,leovegas,model
+2026-12-20 12:52,2026-12-20,La Liga,Alaves vs Elche CF,BTTS,Yes,1.8,0.5346972002028452,0.546650864597552,17:30,pinnacle,ladbrokes_uk,model
+2026-12-20 12:52,2026-12-20,La Liga,Alaves vs Elche CF,BTTS,No,2.1,0.4653027997971548,0.453349135402448,17:30,pinnacle,paddypower,model
+2026-12-20 12:52,2026-12-20,La Liga,Getafe vs Levante,1X2,Home,2.4,0.3992603564432843,0.3407436627426197,17:30,pinnacle,unibet_uk,model
+2026-12-20 12:52,2026-12-20,La Liga,Getafe vs Levante,1X2,Draw,3.25,0.2994232745254785,0.32316220519467576,17:30,pinnacle,unibet_uk,model
+2026-12-20 12:52,2026-12-20,La Liga,Getafe vs Levante,1X2,Away,3.25,0.3013163690312372,0.3360941320627045,17:30,pinnacle,betfair_sb_uk,model
+2026-12-20 12:52,2026-12-20,La Liga,Getafe vs Levante,O/U 2.5,Over 2.5,2.15,0.44872132810790377,0.34788918993395873,17:30,average of UK books,grosvenor,model
+2026-12-20 12:52,2026-12-20,La Liga,Getafe vs Levante,O/U 2.5,Under 2.5,1.75,0.5512786718920962,0.6521108100660413,17:30,average of UK books,leovegas,model
+2026-12-20 12:52,2026-12-20,La Liga,Getafe vs Levante,BTTS,Yes,1.91,0.5412343708433094,0.43189024476333676,17:30,pinnacle,williamhill,model
+2026-12-20 12:52,2026-12-20,La Liga,Getafe vs Levante,BTTS,No,2.0,0.45876562915669056,0.5681097552366632,17:30,pinnacle,skybet,model
+2026-12-20 12:52,2026-12-20,La Liga,La Coruna vs Real Madrid,1X2,Home,15.0,0.06433825507400301,0.14925110151253732,20:00,pinnacle,betfair_sb_uk,model
+2026-12-20 12:52,2026-12-20,La Liga,La Coruna vs Real Madrid,1X2,Draw,7.5,0.11775738663420092,0.2117158488782004,20:00,pinnacle,leovegas,model
+2026-12-20 12:52,2026-12-20,La Liga,La Coruna vs Real Madrid,1X2,Away,1.22,0.8179043582917962,0.6390330496092622,20:00,pinnacle,ladbrokes_uk,model
+2026-12-20 12:52,2026-12-20,La Liga,La Coruna vs Real Madrid,O/U 2.5,Over 2.5,1.34,0.7220853111617132,0.6016505764178733,20:00,average of UK books,betsson,model
+2026-12-20 12:52,2026-12-20,La Liga,La Coruna vs Real Madrid,O/U 2.5,Under 2.5,3.31,0.27791468883828685,0.39834942358212666,20:00,average of UK books,betsson,model
+2026-12-20 12:52,2026-12-20,La Liga,La Coruna vs Real Madrid,BTTS,Yes,1.83,0.5094482237339382,0.5529902954593129,20:00,pinnacle,leovegas,model
+2026-12-20 12:52,2026-12-20,La Liga,La Coruna vs Real Madrid,BTTS,No,2.1,0.49055177626606195,0.44700970454068706,20:00,pinnacle,skybet,model
+2026-12-20 12:52,2026-12-21,Premier League,Chelsea vs Aston Villa,1X2,Home,2.05,0.4649666112874496,0.4476947746659632,20:00,pinnacle,unibet_uk,model
+2026-12-20 12:52,2026-12-21,Premier League,Chelsea vs Aston Villa,1X2,Draw,3.9,0.24816562817058138,0.2460606080255443,20:00,pinnacle,betfair_sb_uk,model
+2026-12-20 12:52,2026-12-21,Premier League,Chelsea vs Aston Villa,1X2,Away,3.5,0.286867760541969,0.3062446173084925,20:00,pinnacle,grosvenor,model
+2026-12-20 12:52,2026-12-21,Premier League,Chelsea vs Aston Villa,O/U 2.5,Over 2.5,1.51,0.6388052592426534,0.6701089020850677,20:00,average of UK books,betsson,model
+2026-12-20 12:52,2026-12-21,Premier League,Chelsea vs Aston Villa,O/U 2.5,Under 2.5,2.59,0.36119474075734664,0.3298910979149323,20:00,average of UK books,betsson,model
+2026-12-20 12:52,2026-12-21,Premier League,Chelsea vs Aston Villa,BTTS,Yes,1.48,0.6530887179738403,0.6827248962352845,20:00,pinnacle,virginbet,model
+2026-12-20 12:52,2026-12-21,Premier League,Chelsea vs Aston Villa,BTTS,No,2.75,0.34691128202615984,0.31727510376471546,20:00,pinnacle,williamhill,model
+2026-12-20 12:52,2026-12-21,La Liga,Ath Bilbao vs Betis,1X2,Home,1.95,0.5088626245028811,0.4254296535450805,20:00,pinnacle,coral,model
+2026-12-20 12:52,2026-12-21,La Liga,Ath Bilbao vs Betis,1X2,Draw,3.9,0.24265609267863608,0.2557473186014055,20:00,pinnacle,betfair_sb_uk,model
+2026-12-20 12:52,2026-12-21,La Liga,Ath Bilbao vs Betis,1X2,Away,3.9,0.24848128281848286,0.31882302785351396,20:00,pinnacle,betfair_sb_uk,model
+2026-12-20 12:52,2026-12-21,La Liga,Ath Bilbao vs Betis,O/U 2.5,Over 2.5,1.67,0.5688165654016182,0.5946490637221957,20:00,average of UK books,leovegas,model
+2026-12-20 12:52,2026-12-21,La Liga,Ath Bilbao vs Betis,O/U 2.5,Under 2.5,2.17,0.4311834345983818,0.40535093627780433,20:00,average of UK books,grosvenor,model
+2026-12-20 12:52,2026-12-21,La Liga,Ath Bilbao vs Betis,BTTS,Yes,1.62,0.5902857741023763,0.6232302338792017,20:00,pinnacle,betfred_uk,model
+2026-12-20 12:52,2026-12-21,La Liga,Ath Bilbao vs Betis,BTTS,No,2.38,0.4097142258976238,0.3767697661207982,20:00,pinnacle,williamhill,model
