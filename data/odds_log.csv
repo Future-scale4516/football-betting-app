@@ -847,3 +847,17 @@ logged_at,match_date,league,fixture,market,selection,logged_odds,market_prob,mod
 2026-12-20 19:35,2026-12-21,La Liga,Ath Bilbao vs Betis,O/U 2.5,Under 2.5,2.18,0.42684483832566006,0.40535093627780433,20:00,average of UK books,leovegas,model
 2026-12-20 19:35,2026-12-21,La Liga,Ath Bilbao vs Betis,BTTS,Yes,1.6,0.6013539852906781,0.6232302338792017,20:00,pinnacle,coral,model
 2026-12-20 19:35,2026-12-21,La Liga,Ath Bilbao vs Betis,BTTS,No,2.38,0.39864601470932187,0.3767697661207982,20:00,pinnacle,williamhill,model
+2026-12-21 16:14,2026-12-21,Premier League,Chelsea vs Aston Villa,1X2,Home,2.1,0.4649827164500841,0.4476947746659632,20:00,pinnacle,unibet_uk,model
+2026-12-21 16:14,2026-12-21,Premier League,Chelsea vs Aston Villa,1X2,Draw,3.9,0.25548394587582296,0.2460606080255443,20:00,pinnacle,unibet_uk,model
+2026-12-21 16:14,2026-12-21,Premier League,Chelsea vs Aston Villa,1X2,Away,3.45,0.27953333767409305,0.3062446173084925,20:00,pinnacle,virginbet,model
+2026-12-21 16:14,2026-12-21,Premier League,Chelsea vs Aston Villa,O/U 2.5,Over 2.5,1.55,0.6098146877144819,0.6701089020850677,20:00,average of UK books,leovegas,model
+2026-12-21 16:14,2026-12-21,Premier League,Chelsea vs Aston Villa,O/U 2.5,Under 2.5,2.35,0.3901853122855182,0.3298910979149323,20:00,average of UK books,leovegas,model
+2026-12-21 16:14,2026-12-21,Premier League,Chelsea vs Aston Villa,BTTS,Yes,1.53,0.6402681231380338,0.6827248962352845,20:00,pinnacle,betway,model
+2026-12-21 16:14,2026-12-21,Premier League,Chelsea vs Aston Villa,BTTS,No,2.7,0.35973187686196617,0.31727510376471546,20:00,pinnacle,paddypower,model
+2026-12-21 16:14,2026-12-21,La Liga,Ath Bilbao vs Betis,1X2,Home,1.91,0.5057866305468037,0.4254296535450805,20:00,pinnacle,betfred_uk,model
+2026-12-21 16:14,2026-12-21,La Liga,Ath Bilbao vs Betis,1X2,Draw,3.9,0.2445203176831007,0.2557473186014055,20:00,pinnacle,coral,model
+2026-12-21 16:14,2026-12-21,La Liga,Ath Bilbao vs Betis,1X2,Away,3.8,0.24969305177009565,0.31882302785351396,20:00,pinnacle,betfair_sb_uk,model
+2026-12-21 16:14,2026-12-21,La Liga,Ath Bilbao vs Betis,O/U 2.5,Over 2.5,1.56,0.6059205458347089,0.5946490637221957,20:00,average of UK books,grosvenor,model
+2026-12-21 16:14,2026-12-21,La Liga,Ath Bilbao vs Betis,O/U 2.5,Under 2.5,2.33,0.3940794541652911,0.40535093627780433,20:00,average of UK books,grosvenor,model
+2026-12-21 16:14,2026-12-21,La Liga,Ath Bilbao vs Betis,BTTS,Yes,1.53,0.6495098039215687,0.6232302338792017,20:00,pinnacle,livescorebet,model
+2026-12-21 16:14,2026-12-21,La Liga,Ath Bilbao vs Betis,BTTS,No,2.7,0.3504901960784314,0.3767697661207982,20:00,pinnacle,skybet,model
