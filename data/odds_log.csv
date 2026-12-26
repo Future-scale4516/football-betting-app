@@ -1456,3 +1456,38 @@ logged_at,match_date,league,fixture,market,selection,logged_odds,market_prob,mod
 2026-12-26 10:37,2026-12-27,Premier League,Crystal Palace vs Arsenal,O/U 2.5,Under 2.5,2.35,0.3901853122855182,0.4810284103768622,19:00,average of UK books,leovegas,model
 2026-12-26 10:37,2026-12-27,Premier League,Crystal Palace vs Arsenal,BTTS,Yes,1.8,0.5335246473207101,0.48514801191494467,19:00,pinnacle,betfred_uk,model
 2026-12-26 10:37,2026-12-27,Premier League,Crystal Palace vs Arsenal,BTTS,No,2.05,0.4664753526792898,0.5148519880850553,19:00,pinnacle,williamhill,model
+2026-12-26 17:51,2026-12-26,Premier League,Hull vs Liverpool,1X2,Home,5.1,0.17480374323498735,0.3287102536736737,17:30,pinnacle,virginbet,model
+2026-12-26 17:51,2026-12-26,Premier League,Hull vs Liverpool,1X2,Draw,4.2,0.21718431371720287,0.2893467904351083,17:30,pinnacle,sport888,model
+2026-12-26 17:51,2026-12-26,Premier League,Hull vs Liverpool,1X2,Away,1.67,0.6080119430478098,0.381942955891218,17:30,pinnacle,paddypower,model
+2026-12-26 17:51,2026-12-26,Premier League,Hull vs Liverpool,O/U 2.5,Over 2.5,1.85,0.5184813381783996,0.5108155008731925,17:30,average of UK books,casumo,model
+2026-12-26 17:51,2026-12-26,Premier League,Hull vs Liverpool,O/U 2.5,Under 2.5,2.0,0.48151866182160047,0.4891844991268075,17:30,average of UK books,grosvenor,model
+2026-12-26 17:51,2026-12-26,Premier League,Hull vs Liverpool,BTTS,Yes,1.87,0.5358008371888081,0.5676779291372183,17:30,pinnacle,betfair_sb_uk,model
+2026-12-26 17:51,2026-12-26,Premier League,Hull vs Liverpool,BTTS,No,2.0,0.46419916281119183,0.43232207086278174,17:30,pinnacle,skybet,model
+2026-12-26 17:51,2026-12-26,Premier League,Newcastle vs Man City,1X2,Home,3.8,0.25302614014901453,0.26357221542014064,20:00,pinnacle,betfair_sb_uk,model
+2026-12-26 17:51,2026-12-26,Premier League,Newcastle vs Man City,1X2,Draw,3.95,0.24642582352490364,0.26713593993557905,20:00,pinnacle,grosvenor,model
+2026-12-26 17:51,2026-12-26,Premier League,Newcastle vs Man City,1X2,Away,1.95,0.5005480363260818,0.46929184464428025,20:00,pinnacle,betfred_uk,model
+2026-12-26 17:51,2026-12-26,Premier League,Newcastle vs Man City,O/U 2.5,Over 2.5,1.51,0.6388052592426534,0.5685342052291863,20:00,average of UK books,betsson,model
+2026-12-26 17:51,2026-12-26,Premier League,Newcastle vs Man City,O/U 2.5,Under 2.5,2.59,0.36119474075734664,0.43146579477081376,20:00,average of UK books,betsson,model
+2026-12-26 17:51,2026-12-26,Premier League,Newcastle vs Man City,BTTS,Yes,1.5,0.6544110495088026,0.5994032571509967,20:00,pinnacle,betfred_uk,model
+2026-12-26 17:51,2026-12-26,Premier League,Newcastle vs Man City,BTTS,No,2.8,0.3455889504911974,0.40059674284900326,20:00,pinnacle,skybet,model
+2026-12-26 17:51,2026-12-27,Premier League,Coventry vs Chelsea,1X2,Home,4.75,0.20091379327725462,0.24532585514880462,14:00,pinnacle,unibet_uk,model
+2026-12-26 17:51,2026-12-27,Premier League,Coventry vs Chelsea,1X2,Draw,4.4,0.21707387167734232,0.2403660807807319,14:00,pinnacle,skybet,model
+2026-12-26 17:51,2026-12-27,Premier League,Coventry vs Chelsea,1X2,Away,1.7,0.5820123350454032,0.5143080640704635,14:00,pinnacle,betfred_uk,model
+2026-12-26 17:51,2026-12-27,Premier League,Coventry vs Chelsea,O/U 2.5,Over 2.5,1.55,0.6152541590567634,0.6569930067908515,14:00,average of UK books,mybookieag,model
+2026-12-26 17:51,2026-12-27,Premier League,Coventry vs Chelsea,O/U 2.5,Under 2.5,2.49,0.3847458409432366,0.34300699320914857,14:00,average of UK books,betsson,model
+2026-12-26 17:51,2026-12-27,Premier League,Coventry vs Chelsea,BTTS,Yes,1.6,0.6030901265431303,0.6580627548699499,14:00,pinnacle,betway,model
+2026-12-26 17:51,2026-12-27,Premier League,Coventry vs Chelsea,BTTS,No,2.4,0.3969098734568696,0.3419372451300501,14:00,pinnacle,skybet,model
+2026-12-26 17:51,2026-12-27,Premier League,Man United vs Nott'm Forest,1X2,Home,2.1,0.45566163260181725,0.478413637928932,16:30,pinnacle,betfred_uk,model
+2026-12-26 17:51,2026-12-27,Premier League,Man United vs Nott'm Forest,1X2,Draw,3.75,0.25875772374021344,0.262203929951606,16:30,pinnacle,unibet_uk,model
+2026-12-26 17:51,2026-12-27,Premier League,Man United vs Nott'm Forest,1X2,Away,3.4,0.2855806436579694,0.25938243211946194,16:30,pinnacle,unibet_uk,model
+2026-12-26 17:51,2026-12-27,Premier League,Man United vs Nott'm Forest,O/U 2.5,Over 2.5,1.6,0.5980235752376977,0.584365053526496,16:30,average of UK books,grosvenor,model
+2026-12-26 17:51,2026-12-27,Premier League,Man United vs Nott'm Forest,O/U 2.5,Under 2.5,2.32,0.40197642476230244,0.41563494647350396,16:30,average of UK books,grosvenor,model
+2026-12-26 17:51,2026-12-27,Premier League,Man United vs Nott'm Forest,BTTS,Yes,1.53,0.6308768750629217,0.609746584270112,16:30,pinnacle,betfred_uk,model
+2026-12-26 17:51,2026-12-27,Premier League,Man United vs Nott'm Forest,BTTS,No,2.55,0.3691231249370784,0.39025341572988803,16:30,pinnacle,betfair_sb_uk,model
+2026-12-26 17:51,2026-12-27,Premier League,Crystal Palace vs Arsenal,1X2,Home,8.5,0.1162843358199907,0.13170634637416745,19:00,pinnacle,grosvenor,model
+2026-12-26 17:51,2026-12-27,Premier League,Crystal Palace vs Arsenal,1X2,Draw,5.0,0.18463302757650757,0.23617611451335915,19:00,pinnacle,betfred_uk,model
+2026-12-26 17:51,2026-12-27,Premier League,Crystal Palace vs Arsenal,1X2,Away,1.4,0.6990826366035018,0.6321175391124734,19:00,pinnacle,sport888,model
+2026-12-26 17:51,2026-12-27,Premier League,Crystal Palace vs Arsenal,O/U 2.5,Over 2.5,1.55,0.6098146877144819,0.5189715896231378,19:00,average of UK books,leovegas,model
+2026-12-26 17:51,2026-12-27,Premier League,Crystal Palace vs Arsenal,O/U 2.5,Under 2.5,2.35,0.3901853122855182,0.4810284103768622,19:00,average of UK books,leovegas,model
+2026-12-26 17:51,2026-12-27,Premier League,Crystal Palace vs Arsenal,BTTS,Yes,1.8,0.5335246473207101,0.48514801191494467,19:00,pinnacle,betfred_uk,model
+2026-12-26 17:51,2026-12-27,Premier League,Crystal Palace vs Arsenal,BTTS,No,2.05,0.4664753526792898,0.5148519880850553,19:00,pinnacle,williamhill,model
