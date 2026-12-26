@@ -1302,3 +1302,157 @@ logged_at,match_date,league,fixture,market,selection,logged_odds,market_prob,mod
 2026-12-26 01:45,2026-12-27,Premier League,Crystal Palace vs Arsenal,O/U 2.5,Under 2.5,2.47,0.3954381605799287,0.4810282247809853,19:00,average of UK books,onexbet,model
 2026-12-26 01:45,2026-12-27,Premier League,Crystal Palace vs Arsenal,BTTS,Yes,1.8,0.5242143779595351,0.4851480227662681,19:00,pinnacle,betfred_uk,model
 2026-12-26 01:45,2026-12-27,Premier League,Crystal Palace vs Arsenal,BTTS,No,2.05,0.4757856220404649,0.5148519772337319,19:00,pinnacle,williamhill,model
+2026-12-26 10:37,2026-12-26,Premier League,Aston Villa vs Leeds,1X2,Home,2.15,0.44983903835216327,0.4280353820659097,12:30,pinnacle,boylesports,model
+2026-12-26 10:37,2026-12-26,Premier League,Aston Villa vs Leeds,1X2,Draw,3.6,0.2762734724317498,0.2850905045632176,12:30,pinnacle,grosvenor,model
+2026-12-26 10:37,2026-12-26,Premier League,Aston Villa vs Leeds,1X2,Away,3.6,0.2738874892160869,0.28687411337087276,12:30,pinnacle,unibet_uk,model
+2026-12-26 10:37,2026-12-26,Premier League,Aston Villa vs Leeds,O/U 2.5,Over 2.5,1.8,0.5313545150501673,0.5142066763732479,12:30,pinnacle,casumo,model
+2026-12-26 10:37,2026-12-26,Premier League,Aston Villa vs Leeds,O/U 2.5,Under 2.5,2.02,0.4686454849498328,0.48579332362675204,12:30,pinnacle,leovegas,model
+2026-12-26 10:37,2026-12-26,Premier League,Aston Villa vs Leeds,BTTS,Yes,1.65,0.5902643455834945,0.5648509252421119,12:30,pinnacle,ladbrokes_uk,model
+2026-12-26 10:37,2026-12-26,Premier League,Aston Villa vs Leeds,BTTS,No,2.38,0.40973565441650556,0.43514907475788817,12:30,pinnacle,skybet,model
+2026-12-26 10:37,2026-12-26,Premier League,Tottenham vs Bournemouth,1X2,Home,2.3,0.42569791360453546,0.35929967358856263,15:00,pinnacle,unibet_uk,model
+2026-12-26 10:37,2026-12-26,Premier League,Tottenham vs Bournemouth,1X2,Draw,3.6,0.2767628067324396,0.2954154654967216,15:00,pinnacle,unibet_uk,model
+2026-12-26 10:37,2026-12-26,Premier League,Tottenham vs Bournemouth,1X2,Away,3.2,0.29753927966302496,0.3452848609147159,15:00,pinnacle,boylesports,model
+2026-12-26 10:37,2026-12-26,Premier League,Tottenham vs Bournemouth,O/U 2.5,Over 2.5,1.75,0.5506678281068524,0.4896835456321251,15:00,average of UK books,grosvenor,model
+2026-12-26 10:37,2026-12-26,Premier League,Tottenham vs Bournemouth,O/U 2.5,Under 2.5,2.1,0.44933217189314756,0.5103164543678749,15:00,average of UK books,leovegas,model
+2026-12-26 10:37,2026-12-26,Premier League,Tottenham vs Bournemouth,BTTS,Yes,1.62,0.6047976893387521,0.552270092427767,15:00,pinnacle,betfred_uk,model
+2026-12-26 10:37,2026-12-26,Premier League,Tottenham vs Bournemouth,BTTS,No,2.45,0.395202310661248,0.447729907572233,15:00,pinnacle,betfair_sb_uk,model
+2026-12-26 10:37,2026-12-26,Premier League,Ipswich vs Brentford,1X2,Home,4.75,0.20434615400646783,0.22846038083958567,15:00,pinnacle,grosvenor,model
+2026-12-26 10:37,2026-12-26,Premier League,Ipswich vs Brentford,1X2,Draw,4.2,0.2269880205579955,0.2493822559828832,15:00,pinnacle,grosvenor,model
+2026-12-26 10:37,2026-12-26,Premier League,Ipswich vs Brentford,1X2,Away,1.73,0.5686658254355368,0.5221573631775311,15:00,pinnacle,unibet_uk,model
+2026-12-26 10:37,2026-12-26,Premier League,Ipswich vs Brentford,O/U 2.5,Over 2.5,1.6,0.5969827586206897,0.6078539443230959,15:00,average of UK books,grosvenor,model
+2026-12-26 10:37,2026-12-26,Premier League,Ipswich vs Brentford,O/U 2.5,Under 2.5,2.32,0.4030172413793104,0.3921460556769041,15:00,average of UK books,grosvenor,model
+2026-12-26 10:37,2026-12-26,Premier League,Ipswich vs Brentford,BTTS,Yes,1.6,0.6084183673469388,0.6158461946784276,15:00,pinnacle,livescorebet,model
+2026-12-26 10:37,2026-12-26,Premier League,Ipswich vs Brentford,BTTS,No,2.5,0.39158163265306123,0.38415380532157234,15:00,pinnacle,skybet,model
+2026-12-26 10:37,2026-12-26,Premier League,Fulham vs Brighton,1X2,Home,4.5,0.21422064043622668,0.2615544831574166,15:00,pinnacle,betfair_sb_uk,model
+2026-12-26 10:37,2026-12-26,Premier League,Fulham vs Brighton,1X2,Draw,3.75,0.25470154611561596,0.3091799058220755,15:00,pinnacle,unibet_uk,model
+2026-12-26 10:37,2026-12-26,Premier League,Fulham vs Brighton,1X2,Away,1.84,0.5310778134481573,0.4292656110205081,15:00,pinnacle,unibet_uk,model
+2026-12-26 10:37,2026-12-26,Premier League,Fulham vs Brighton,O/U 2.5,Over 2.5,1.8,0.5310466637461264,0.41804404260922795,15:00,average of UK books,casumo,model
+2026-12-26 10:37,2026-12-26,Premier League,Fulham vs Brighton,O/U 2.5,Under 2.5,2.05,0.46895333625387375,0.581955957390772,15:00,average of UK books,grosvenor,model
+2026-12-26 10:37,2026-12-26,Premier League,Fulham vs Brighton,BTTS,Yes,1.73,0.550446049277825,0.4865450419583975,15:00,pinnacle,ladbrokes_uk,model
+2026-12-26 10:37,2026-12-26,Premier League,Fulham vs Brighton,BTTS,No,2.12,0.449553950722175,0.5134549580416026,15:00,pinnacle,virginbet,model
+2026-12-26 10:37,2026-12-26,Premier League,Everton vs Sunderland,1X2,Home,1.95,0.502398307585285,0.448380194240566,15:00,pinnacle,coral,model
+2026-12-26 10:37,2026-12-26,Premier League,Everton vs Sunderland,1X2,Draw,3.4,0.2792978625479812,0.3088873778559596,15:00,pinnacle,unibet_uk,model
+2026-12-26 10:37,2026-12-26,Premier League,Everton vs Sunderland,1X2,Away,4.6,0.21830382986673366,0.24273242790347446,15:00,pinnacle,grosvenor,model
+2026-12-26 10:37,2026-12-26,Premier League,Everton vs Sunderland,O/U 2.5,Over 2.5,2.12,0.4501194104898676,0.4082912436204865,15:00,average of UK books,grosvenor,model
+2026-12-26 10:37,2026-12-26,Premier League,Everton vs Sunderland,O/U 2.5,Under 2.5,1.73,0.5498805895101324,0.5917087563795135,15:00,average of UK books,leovegas,model
+2026-12-26 10:37,2026-12-26,Premier League,Everton vs Sunderland,BTTS,Yes,1.91,0.5,0.473728191677783,15:00,pinnacle,betfred_uk,model
+2026-12-26 10:37,2026-12-26,Premier League,Everton vs Sunderland,BTTS,No,2.0,0.5,0.526271808322217,15:00,pinnacle,williamhill,model
+2026-12-26 10:37,2026-12-26,Premier League,Hull vs Liverpool,1X2,Home,6.1,0.15158717523695184,0.3287102536736737,17:30,pinnacle,grosvenor,model
+2026-12-26 10:37,2026-12-26,Premier League,Hull vs Liverpool,1X2,Draw,5.0,0.1904775950825653,0.2893467904351083,17:30,pinnacle,unibet_uk,model
+2026-12-26 10:37,2026-12-26,Premier League,Hull vs Liverpool,1X2,Away,1.52,0.657935229680483,0.381942955891218,17:30,pinnacle,unibet_uk,model
+2026-12-26 10:37,2026-12-26,Premier League,Hull vs Liverpool,O/U 2.5,Over 2.5,1.42,0.6815379676592876,0.5108155008731925,17:30,average of UK books,betsson,model
+2026-12-26 10:37,2026-12-26,Premier League,Hull vs Liverpool,O/U 2.5,Under 2.5,2.92,0.3184620323407124,0.4891844991268075,17:30,average of UK books,betsson,model
+2026-12-26 10:37,2026-12-26,Premier League,Hull vs Liverpool,BTTS,Yes,1.62,0.6280281159784109,0.5676779291372183,17:30,pinnacle,williamhill,model
+2026-12-26 10:37,2026-12-26,Premier League,Hull vs Liverpool,BTTS,No,2.55,0.3719718840215892,0.43232207086278174,17:30,pinnacle,betfair_sb_uk,model
+2026-12-26 10:37,2026-12-26,Premier League,Newcastle vs Man City,1X2,Home,3.5,0.2721623586377227,0.26357221542014064,20:00,pinnacle,paddypower,model
+2026-12-26 10:37,2026-12-26,Premier League,Newcastle vs Man City,1X2,Draw,3.9,0.24926507662295785,0.26713593993557905,20:00,pinnacle,unibet_uk,model
+2026-12-26 10:37,2026-12-26,Premier League,Newcastle vs Man City,1X2,Away,2.05,0.4785725647393194,0.46929184464428025,20:00,pinnacle,unibet_uk,model
+2026-12-26 10:37,2026-12-26,Premier League,Newcastle vs Man City,O/U 2.5,Over 2.5,1.54,0.6205936920222634,0.5685342052291863,20:00,average of UK books,grosvenor,model
+2026-12-26 10:37,2026-12-26,Premier League,Newcastle vs Man City,O/U 2.5,Under 2.5,2.45,0.3794063079777365,0.43146579477081376,20:00,average of UK books,grosvenor,model
+2026-12-26 10:37,2026-12-26,Premier League,Newcastle vs Man City,BTTS,Yes,1.48,0.6495098039215687,0.5994032571509967,20:00,pinnacle,unibet_uk,model
+2026-12-26 10:37,2026-12-26,Premier League,Newcastle vs Man City,BTTS,No,2.8,0.3504901960784314,0.40059674284900326,20:00,pinnacle,skybet,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Bolton vs Burnley,1X2,Home,2.4,0.41690491258088447,0.5464753748324968,12:30,pinnacle,betfred_uk,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Bolton vs Burnley,1X2,Draw,3.7,0.25391517420927495,0.20239785287868217,12:30,pinnacle,leovegas,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Bolton vs Burnley,1X2,Away,2.9,0.32917991320984064,0.2511267722888211,12:30,pinnacle,betfair_sb_uk,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Bolton vs Burnley,O/U 2.5,Over 2.5,1.62,0.5938357405548385,0.7541551024669275,12:30,average of UK books,grosvenor,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Bolton vs Burnley,O/U 2.5,Under 2.5,2.38,0.40616425944516166,0.24584489753307234,12:30,average of UK books,leovegas,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Bolton vs Burnley,BTTS,Yes,1.52,0.6467661691542288,0.7239249652491785,12:30,pinnacle,virginbet,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Bolton vs Burnley,BTTS,No,2.62,0.3532338308457712,0.2760750347508216,12:30,pinnacle,williamhill,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Sheffield United vs Middlesbrough,1X2,Home,3.4,0.2818096949804525,0.3061104253023246,12:30,pinnacle,betfred_uk,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Sheffield United vs Middlesbrough,1X2,Draw,3.6,0.2704639289824782,0.2631966309354142,12:30,pinnacle,skybet,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Sheffield United vs Middlesbrough,1X2,Away,2.18,0.44772637603706944,0.4306929437622613,12:30,pinnacle,leovegas,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Sheffield United vs Middlesbrough,O/U 2.5,Over 2.5,1.88,0.49734289889730304,0.5246571047324524,12:30,pinnacle,leovegas,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Sheffield United vs Middlesbrough,O/U 2.5,Under 2.5,1.94,0.5026571011026969,0.4753428952675476,12:30,pinnacle,grosvenor,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Sheffield United vs Middlesbrough,BTTS,Yes,1.73,0.5428036383092563,0.564228298397421,12:30,pinnacle,betfred_uk,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Sheffield United vs Middlesbrough,BTTS,No,2.12,0.45719636169074385,0.4357717016025791,12:30,pinnacle,livescorebet,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Blackburn Rovers vs Birmingham,1X2,Home,3.5,0.27929936485689644,0.2851299836793493,15:00,pinnacle,betfair_sb_uk,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Blackburn Rovers vs Birmingham,1X2,Draw,3.5,0.2666228569524864,0.27280629076536234,15:00,pinnacle,leovegas,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Blackburn Rovers vs Birmingham,1X2,Away,2.2,0.4540777781906172,0.4420637255552884,15:00,pinnacle,betfred_uk,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Blackburn Rovers vs Birmingham,O/U 2.5,Over 2.5,1.85,0.5,0.4772797629231597,15:00,pinnacle,leovegas,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Blackburn Rovers vs Birmingham,O/U 2.5,Under 2.5,1.92,0.5,0.5227202370768403,15:00,pinnacle,leovegas,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Blackburn Rovers vs Birmingham,BTTS,Yes,1.7,0.5493491250533504,0.5242256935119375,15:00,pinnacle,leovegas,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Blackburn Rovers vs Birmingham,BTTS,No,2.1,0.4506508749466496,0.47577430648806257,15:00,pinnacle,betfred_uk,model
+2026-12-26 10:37,2026-12-26,EFL Championship,QPR vs Bristol City,1X2,Home,1.67,0.5858970518428418,0.48919851089180316,15:00,pinnacle,leovegas,model
+2026-12-26 10:37,2026-12-26,EFL Championship,QPR vs Bristol City,1X2,Draw,4.1,0.23324331707840879,0.2579080997048783,15:00,pinnacle,leovegas,model
+2026-12-26 10:37,2026-12-26,EFL Championship,QPR vs Bristol City,1X2,Away,5.0,0.18085963107874947,0.2528933894033186,15:00,pinnacle,casumo,model
+2026-12-26 10:37,2026-12-26,EFL Championship,QPR vs Bristol City,O/U 2.5,Over 2.5,1.68,0.5681470485257838,0.5152308419884578,15:00,average of UK books,leovegas,model
+2026-12-26 10:37,2026-12-26,EFL Championship,QPR vs Bristol City,O/U 2.5,Under 2.5,2.15,0.4318529514742162,0.4847691580115422,15:00,average of UK books,leovegas,model
+2026-12-26 10:37,2026-12-26,EFL Championship,QPR vs Bristol City,BTTS,Yes,1.73,0.5493491250533504,0.5440665278508254,15:00,pinnacle,betfred_uk,model
+2026-12-26 10:37,2026-12-26,EFL Championship,QPR vs Bristol City,BTTS,No,2.1,0.4506508749466496,0.4559334721491745,15:00,pinnacle,leovegas,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Cardiff vs Millwall,1X2,Home,2.02,0.4860773649951349,0.4633297809773371,15:00,pinnacle,leovegas,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Cardiff vs Millwall,1X2,Draw,4.0,0.23558622724845435,0.21831142018675578,15:00,pinnacle,leovegas,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Cardiff vs Millwall,1X2,Away,3.4,0.27833640775641066,0.3183587988359071,15:00,pinnacle,betfair_sb_uk,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Cardiff vs Millwall,O/U 2.5,Over 2.5,1.39,0.6910738500542986,0.7280623209095317,15:00,average of UK books,nordicbet,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Cardiff vs Millwall,O/U 2.5,Under 2.5,2.98,0.30892614994570156,0.2719376790904683,15:00,average of UK books,betsson,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Cardiff vs Millwall,BTTS,Yes,1.4,0.6963711529627928,0.719757353951343,15:00,pinnacle,coral,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Cardiff vs Millwall,BTTS,No,3.0,0.30362884703720716,0.280242646048657,15:00,pinnacle,betfred_uk,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Charlton vs Southampton,1X2,Home,3.9,0.2527409011814906,0.25601001206053475,15:00,pinnacle,betfair_sb_uk,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Charlton vs Southampton,1X2,Draw,3.8,0.24608113964723186,0.2541525083718688,15:00,pinnacle,leovegas,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Charlton vs Southampton,1X2,Away,1.95,0.5011779591712775,0.48983747956759655,15:00,pinnacle,coral,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Charlton vs Southampton,O/U 2.5,Over 2.5,1.66,0.5802322291627544,0.5326949833902799,15:00,average of UK books,grosvenor,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Charlton vs Southampton,O/U 2.5,Under 2.5,2.3,0.4197677708372456,0.4673050166097201,15:00,average of UK books,leovegas,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Charlton vs Southampton,BTTS,Yes,1.6,0.6140265464049608,0.5581845448145164,15:00,pinnacle,williamhill,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Charlton vs Southampton,BTTS,No,2.38,0.3859734535950393,0.4418154551854836,15:00,pinnacle,leovegas,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Preston vs Derby,1X2,Home,2.75,0.3497660069849147,0.37507468054624704,15:00,pinnacle,betfair_sb_uk,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Preston vs Derby,1X2,Draw,3.3,0.2925909826957092,0.28186391810393063,15:00,pinnacle,leovegas,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Preston vs Derby,1X2,Away,2.7,0.3576430103193761,0.3430614013498224,15:00,pinnacle,virginbet,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Preston vs Derby,O/U 2.5,Over 2.5,2.0,0.47089011866577923,0.4590692916664349,15:00,average of UK books,leovegas,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Preston vs Derby,O/U 2.5,Under 2.5,1.81,0.5291098813342208,0.5409307083335652,15:00,average of UK books,grosvenor,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Preston vs Derby,BTTS,Yes,1.75,0.5269186249966351,0.5174080290630331,15:00,pinnacle,leovegas,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Preston vs Derby,BTTS,No,2.05,0.473081375003365,0.482591970936967,15:00,pinnacle,williamhill,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Lincoln vs West Brom,1X2,Home,4.1,0.23751392157792536,0.2269297537683172,15:00,pinnacle,betfair_sb_uk,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Lincoln vs West Brom,1X2,Draw,3.35,0.28896567835373455,0.28370768003401675,15:00,pinnacle,leovegas,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Lincoln vs West Brom,1X2,Away,2.02,0.4735204000683402,0.4893625661976661,15:00,pinnacle,leovegas,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Lincoln vs West Brom,O/U 2.5,Over 2.5,2.2,0.43258012312890365,0.401763446430369,15:00,average of UK books,leovegas,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Lincoln vs West Brom,O/U 2.5,Under 2.5,1.68,0.5674198768710963,0.598236553569631,15:00,average of UK books,grosvenor,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Lincoln vs West Brom,BTTS,Yes,2.0,0.4653027997971548,0.44833148189864036,15:00,pinnacle,betfred_uk,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Lincoln vs West Brom,BTTS,No,1.86,0.5346972002028452,0.5516685181013596,15:00,pinnacle,livescorebet,model
+2026-12-26 10:37,2026-12-26,EFL Championship,West Ham vs Norwich,1X2,Home,1.75,0.562573305279708,0.5541515947502736,15:00,pinnacle,leovegas,model
+2026-12-26 10:37,2026-12-26,EFL Championship,West Ham vs Norwich,1X2,Draw,4.0,0.2331183325529406,0.22077718870100202,15:00,pinnacle,leovegas,model
+2026-12-26 10:37,2026-12-26,EFL Championship,West Ham vs Norwich,1X2,Away,4.6,0.20430836216735135,0.22507121654872442,15:00,pinnacle,casumo,model
+2026-12-26 10:37,2026-12-26,EFL Championship,West Ham vs Norwich,O/U 2.5,Over 2.5,1.62,0.6026410495674612,0.6451290007457735,15:00,average of UK books,leovegas,model
+2026-12-26 10:37,2026-12-26,EFL Championship,West Ham vs Norwich,O/U 2.5,Under 2.5,2.35,0.39735895043253877,0.3548709992542265,15:00,average of UK books,grosvenor,model
+2026-12-26 10:37,2026-12-26,EFL Championship,West Ham vs Norwich,BTTS,Yes,1.62,0.5828642079233967,0.6300401879747116,15:00,pinnacle,betfred_uk,model
+2026-12-26 10:37,2026-12-26,EFL Championship,West Ham vs Norwich,BTTS,No,2.3,0.4171357920766034,0.36995981202528844,15:00,pinnacle,livescorebet,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Portsmouth vs Watford,1X2,Home,1.98,0.5002536605509766,0.43833019659704364,15:00,pinnacle,leovegas,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Portsmouth vs Watford,1X2,Draw,3.5,0.2702432536218198,0.2904209944400827,15:00,pinnacle,coral,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Portsmouth vs Watford,1X2,Away,4.2,0.22950308582720344,0.2712488089628737,15:00,pinnacle,betfair_sb_uk,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Portsmouth vs Watford,O/U 2.5,Over 2.5,2.02,0.47383888282896086,0.40723830707088154,15:00,average of UK books,leovegas,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Portsmouth vs Watford,O/U 2.5,Under 2.5,1.8,0.5261611171710392,0.5927616929291184,15:00,average of UK books,grosvenor,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Portsmouth vs Watford,BTTS,Yes,1.85,0.4986506908462866,0.4669387208584613,15:00,pinnacle,ladbrokes_uk,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Portsmouth vs Watford,BTTS,No,2.0,0.5013493091537133,0.5330612791415387,15:00,pinnacle,williamhill,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Stoke vs Wrexham,1X2,Home,2.25,0.4391255353153651,0.4183096760023528,15:00,pinnacle,leovegas,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Stoke vs Wrexham,1X2,Draw,3.1,0.3174936375975,0.28796152484253384,15:00,pinnacle,virginbet,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Stoke vs Wrexham,1X2,Away,3.9,0.24338082708713485,0.29372879915511346,15:00,pinnacle,betfair_sb_uk,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Stoke vs Wrexham,O/U 2.5,Over 2.5,2.5,0.3839655577069765,0.425177712160653,15:00,average of UK books,leovegas,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Stoke vs Wrexham,O/U 2.5,Under 2.5,1.56,0.6160344422930235,0.574822287839347,15:00,average of UK books,grosvenor,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Stoke vs Wrexham,BTTS,Yes,2.1,0.44793057409879844,0.4856304568064453,15:00,pinnacle,ladbrokes_uk,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Stoke vs Wrexham,BTTS,No,1.8,0.5520694259012016,0.5143695431935547,15:00,pinnacle,williamhill,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Wolverhampton Wanderers vs Swansea,1X2,Home,1.62,0.6185415574420455,0.32149791367520353,15:00,pinnacle,betfred_uk,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Wolverhampton Wanderers vs Swansea,1X2,Draw,4.4,0.2138997473500285,0.27211110045240083,15:00,pinnacle,leovegas,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Wolverhampton Wanderers vs Swansea,1X2,Away,5.8,0.1675586952079261,0.40639098587239564,15:00,pinnacle,grosvenor,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Wolverhampton Wanderers vs Swansea,O/U 2.5,Over 2.5,1.61,0.5911753353965792,0.4935548775183644,15:00,average of UK books,grosvenor,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Wolverhampton Wanderers vs Swansea,O/U 2.5,Under 2.5,2.3,0.40882466460342076,0.5064451224816356,15:00,average of UK books,leovegas,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Wolverhampton Wanderers vs Swansea,BTTS,Yes,1.72,0.5651249335459861,0.5425739219658484,15:00,pinnacle,livescorebet,model
+2026-12-26 10:37,2026-12-26,EFL Championship,Wolverhampton Wanderers vs Swansea,BTTS,No,2.15,0.4348750664540139,0.4574260780341516,15:00,pinnacle,leovegas,model
+2026-12-26 10:37,2026-12-27,Premier League,Coventry vs Chelsea,1X2,Home,4.75,0.20060574772661885,0.24532585514880462,14:00,pinnacle,unibet_uk,model
+2026-12-26 10:37,2026-12-27,Premier League,Coventry vs Chelsea,1X2,Draw,4.35,0.21720809986220013,0.2403660807807319,14:00,pinnacle,grosvenor,model
+2026-12-26 10:37,2026-12-27,Premier League,Coventry vs Chelsea,1X2,Away,1.7,0.582186152411181,0.5143080640704635,14:00,pinnacle,betfred_uk,model
+2026-12-26 10:37,2026-12-27,Premier League,Coventry vs Chelsea,O/U 2.5,Over 2.5,1.56,0.6131362644828015,0.6569930067908515,14:00,average of UK books,betsson,model
+2026-12-26 10:37,2026-12-27,Premier League,Coventry vs Chelsea,O/U 2.5,Under 2.5,2.45,0.3868637355171985,0.34300699320914857,14:00,average of UK books,betsson,model
+2026-12-26 10:37,2026-12-27,Premier League,Coventry vs Chelsea,BTTS,Yes,1.6,0.6030901265431303,0.6580627548699499,14:00,pinnacle,betway,model
+2026-12-26 10:37,2026-12-27,Premier League,Coventry vs Chelsea,BTTS,No,2.38,0.3969098734568696,0.3419372451300501,14:00,pinnacle,betfred_uk,model
+2026-12-26 10:37,2026-12-27,Premier League,Man United vs Nott'm Forest,1X2,Home,2.1,0.4628458513284735,0.478413637928932,16:30,pinnacle,betfred_uk,model
+2026-12-26 10:37,2026-12-27,Premier League,Man United vs Nott'm Forest,1X2,Draw,3.8,0.257841016911044,0.262203929951606,16:30,pinnacle,coral,model
+2026-12-26 10:37,2026-12-27,Premier League,Man United vs Nott'm Forest,1X2,Away,3.4,0.27931313176048256,0.25938243211946194,16:30,pinnacle,unibet_uk,model
+2026-12-26 10:37,2026-12-27,Premier League,Man United vs Nott'm Forest,O/U 2.5,Over 2.5,1.63,0.5917953179450761,0.584365053526496,16:30,average of UK books,grosvenor,model
+2026-12-26 10:37,2026-12-27,Premier League,Man United vs Nott'm Forest,O/U 2.5,Under 2.5,2.3,0.408204682054924,0.41563494647350396,16:30,average of UK books,leovegas,model
+2026-12-26 10:37,2026-12-27,Premier League,Man United vs Nott'm Forest,BTTS,Yes,1.55,0.6293628246753247,0.609746584270112,16:30,pinnacle,livescorebet,model
+2026-12-26 10:37,2026-12-27,Premier League,Man United vs Nott'm Forest,BTTS,No,2.55,0.3706371753246754,0.39025341572988803,16:30,pinnacle,paddypower,model
+2026-12-26 10:37,2026-12-27,Premier League,Crystal Palace vs Arsenal,1X2,Home,8.5,0.1187515981272598,0.13170634637416745,19:00,pinnacle,grosvenor,model
+2026-12-26 10:37,2026-12-27,Premier League,Crystal Palace vs Arsenal,1X2,Draw,5.0,0.18636179519438836,0.23617611451335915,19:00,pinnacle,betfred_uk,model
+2026-12-26 10:37,2026-12-27,Premier League,Crystal Palace vs Arsenal,1X2,Away,1.4,0.6948866066783519,0.6321175391124734,19:00,pinnacle,sport888,model
+2026-12-26 10:37,2026-12-27,Premier League,Crystal Palace vs Arsenal,O/U 2.5,Over 2.5,1.55,0.6098146877144819,0.5189715896231378,19:00,average of UK books,leovegas,model
+2026-12-26 10:37,2026-12-27,Premier League,Crystal Palace vs Arsenal,O/U 2.5,Under 2.5,2.35,0.3901853122855182,0.4810284103768622,19:00,average of UK books,leovegas,model
+2026-12-26 10:37,2026-12-27,Premier League,Crystal Palace vs Arsenal,BTTS,Yes,1.8,0.5335246473207101,0.48514801191494467,19:00,pinnacle,betfred_uk,model
+2026-12-26 10:37,2026-12-27,Premier League,Crystal Palace vs Arsenal,BTTS,No,2.05,0.4664753526792898,0.5148519880850553,19:00,pinnacle,williamhill,model
