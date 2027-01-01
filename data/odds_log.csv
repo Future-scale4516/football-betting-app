@@ -2303,3 +2303,276 @@ logged_at,match_date,league,fixture,market,selection,logged_odds,market_prob,mod
 2026-12-31 17:30,2027-01-02,Ligue 1,Troyes vs Rennes,O/U 2.5,Under 2.5,2.35,0.4029789179391164,0.36887100100275094,20:00,average of UK books,leovegas,model
 2026-12-31 17:30,2027-01-02,Ligue 1,Troyes vs Rennes,BTTS,Yes,1.55,0.6221001221001221,0.6337188795644599,20:00,pinnacle,betway,model
 2026-12-31 17:30,2027-01-02,Ligue 1,Troyes vs Rennes,BTTS,No,2.5,0.377899877899878,0.36628112043554006,20:00,pinnacle,skybet,model
+2027-01-01 17:44,2027-01-01,Premier League,Leeds vs Everton,1X2,Home,1.88,0.5249132682506011,0.4556087662470116,20:00,pinnacle,unibet_uk,model
+2027-01-01 17:44,2027-01-01,Premier League,Leeds vs Everton,1X2,Draw,3.6,0.27188648841969043,0.30527517291749073,20:00,pinnacle,skybet,model
+2027-01-01 17:44,2027-01-01,Premier League,Leeds vs Everton,1X2,Away,4.7,0.2032002433297086,0.2391160608354976,20:00,pinnacle,grosvenor,model
+2027-01-01 17:44,2027-01-01,Premier League,Leeds vs Everton,O/U 2.5,Over 2.5,2.12,0.4447986416644394,0.43608757188105945,20:00,average of UK books,leovegas,model
+2027-01-01 17:44,2027-01-01,Premier League,Leeds vs Everton,O/U 2.5,Under 2.5,1.73,0.5552013583355606,0.5639124281189405,20:00,average of UK books,grosvenor,model
+2027-01-01 17:44,2027-01-01,Premier League,Leeds vs Everton,BTTS,Yes,2.0,0.4694944028860948,0.49713079830615514,20:00,pinnacle,betfred_uk,model
+2027-01-01 17:44,2027-01-01,Premier League,Leeds vs Everton,BTTS,No,1.91,0.5305055971139052,0.5028692016938449,20:00,pinnacle,williamhill,model
+2027-01-01 17:44,2027-01-01,EFL Championship,Burnley vs Sheffield United,1X2,Home,17.0,0.3025889952384938,0.30463441863823026,17:30,pinnacle,boylesports,model
+2027-01-01 17:44,2027-01-01,EFL Championship,Burnley vs Sheffield United,1X2,Draw,8.5,0.282639851480444,0.24090379485356275,17:30,pinnacle,betvictor,model
+2027-01-01 17:44,2027-01-01,EFL Championship,Burnley vs Sheffield United,1X2,Away,2.3,0.4147711532810623,0.45446178650820707,17:30,pinnacle,betfred_uk,model
+2027-01-01 17:44,2027-01-01,EFL Championship,Burnley vs Sheffield United,O/U 2.5,Over 2.5,1.84,0.5290206838328408,0.6114373730695635,17:30,pinnacle,onexbet,model
+2027-01-01 17:44,2027-01-01,EFL Championship,Burnley vs Sheffield United,O/U 2.5,Under 2.5,2.03,0.4709793161671592,0.3885626269304365,17:30,pinnacle,onexbet,model
+2027-01-01 17:44,2027-01-01,EFL Championship,Burnley vs Sheffield United,BTTS,Yes,1.62,0.5828642079233967,0.6282808032643168,17:30,pinnacle,betfred_uk,model
+2027-01-01 17:44,2027-01-01,EFL Championship,Burnley vs Sheffield United,BTTS,No,3.0,0.4171357920766034,0.37171919673568327,17:30,pinnacle,ladbrokes_uk,model
+2027-01-01 17:44,2027-01-02,Premier League,Brighton vs Man United,1X2,Home,1.8,0.5405702821426374,0.5129822500551018,12:30,pinnacle,williamhill,model
+2027-01-01 17:44,2027-01-02,Premier League,Brighton vs Man United,1X2,Draw,4.25,0.22857926195315595,0.25686388424053536,12:30,pinnacle,unibet_uk,model
+2027-01-01 17:44,2027-01-02,Premier League,Brighton vs Man United,1X2,Away,4.2,0.23085045590420658,0.23015386570436291,12:30,pinnacle,boylesports,model
+2027-01-01 17:44,2027-01-02,Premier League,Brighton vs Man United,O/U 2.5,Over 2.5,1.51,0.6388052592426534,0.5989843827428252,12:30,average of UK books,betsson,model
+2027-01-01 17:44,2027-01-02,Premier League,Brighton vs Man United,O/U 2.5,Under 2.5,2.59,0.36119474075734664,0.4010156172571749,12:30,average of UK books,betsson,model
+2027-01-01 17:44,2027-01-02,Premier League,Brighton vs Man United,BTTS,Yes,1.53,0.6308768750629217,0.613067106311414,12:30,pinnacle,betway,model
+2027-01-01 17:44,2027-01-02,Premier League,Brighton vs Man United,BTTS,No,2.63,0.3691231249370784,0.38693289368858597,12:30,pinnacle,skybet,model
+2027-01-01 17:44,2027-01-02,Premier League,Arsenal vs Ipswich,1X2,Home,1.17,0.8507915695860298,0.8233196865471953,15:00,pinnacle,ladbrokes_uk,model
+2027-01-01 17:44,2027-01-02,Premier League,Arsenal vs Ipswich,1X2,Draw,9.0,0.10357398290935188,0.13592932457802118,15:00,pinnacle,skybet,model
+2027-01-01 17:44,2027-01-02,Premier League,Arsenal vs Ipswich,1X2,Away,21.0,0.045634447504618446,0.04075098887478343,15:00,pinnacle,boylesports,model
+2027-01-01 17:44,2027-01-02,Premier League,Arsenal vs Ipswich,O/U 2.5,Over 2.5,1.41,0.6869555462234871,0.6283988059878259,15:00,average of UK books,betsson,model
+2027-01-01 17:44,2027-01-02,Premier League,Arsenal vs Ipswich,O/U 2.5,Under 2.5,2.97,0.313044453776513,0.3716011940121741,15:00,average of UK books,betsson,model
+2027-01-01 17:44,2027-01-02,Premier League,Arsenal vs Ipswich,BTTS,Yes,2.3,0.4013054005684809,0.3912165772728628,15:00,pinnacle,unibet_uk,model
+2027-01-01 17:44,2027-01-02,Premier League,Arsenal vs Ipswich,BTTS,No,1.66,0.598694599431519,0.6087834227271373,15:00,pinnacle,livescorebet,model
+2027-01-01 17:44,2027-01-02,Premier League,Brentford vs Crystal Palace,1X2,Home,1.58,0.6265468070863506,0.5649351289599733,15:00,pinnacle,unibet_uk,model
+2027-01-01 17:44,2027-01-02,Premier League,Brentford vs Crystal Palace,1X2,Draw,4.5,0.21139373678787168,0.24739412315887482,15:00,pinnacle,unibet_uk,model
+2027-01-01 17:44,2027-01-02,Premier League,Brentford vs Crystal Palace,1X2,Away,5.5,0.16205945612577766,0.18767074788115196,15:00,pinnacle,betfred_uk,model
+2027-01-01 17:44,2027-01-02,Premier League,Brentford vs Crystal Palace,O/U 2.5,Over 2.5,1.57,0.6077600339236455,0.5876919942354332,15:00,average of UK books,grosvenor,model
+2027-01-01 17:44,2027-01-02,Premier League,Brentford vs Crystal Palace,O/U 2.5,Under 2.5,2.35,0.3922399660763545,0.41230800576456683,15:00,average of UK books,leovegas,model
+2027-01-01 17:44,2027-01-02,Premier League,Brentford vs Crystal Palace,BTTS,Yes,1.67,0.5753968253968255,0.5836381256691082,15:00,pinnacle,betway,model
+2027-01-01 17:44,2027-01-02,Premier League,Brentford vs Crystal Palace,BTTS,No,2.3,0.4246031746031746,0.4163618743308918,15:00,pinnacle,paddypower,model
+2027-01-01 17:44,2027-01-02,Premier League,Liverpool vs Coventry,1X2,Home,1.25,0.7889498309223207,0.7142428991439065,15:00,pinnacle,williamhill,model
+2027-01-01 17:44,2027-01-02,Premier League,Liverpool vs Coventry,1X2,Draw,7.0,0.13204210674177344,0.1809249749205847,15:00,pinnacle,unibet_uk,model
+2027-01-01 17:44,2027-01-02,Premier League,Liverpool vs Coventry,1X2,Away,12.0,0.07900806233590581,0.10483212593550884,15:00,pinnacle,boylesports,model
+2027-01-01 17:44,2027-01-02,Premier League,Liverpool vs Coventry,O/U 2.5,Over 2.5,1.33,0.7271290076912907,0.6852563080049218,15:00,average of UK books,nordicbet,model
+2027-01-01 17:44,2027-01-02,Premier League,Liverpool vs Coventry,O/U 2.5,Under 2.5,3.37,0.27287099230870926,0.31474369199507835,15:00,average of UK books,betsson,model
+2027-01-01 17:44,2027-01-02,Premier League,Liverpool vs Coventry,BTTS,Yes,1.78,0.545995670995671,0.5777136835181512,15:00,pinnacle,unibet_uk,model
+2027-01-01 17:44,2027-01-02,Premier League,Liverpool vs Coventry,BTTS,No,2.1,0.45400432900432897,0.4222863164818488,15:00,pinnacle,williamhill,model
+2027-01-01 17:44,2027-01-02,Premier League,Nott'm Forest vs Fulham,1X2,Home,1.91,0.5166251034272079,0.4348423866602288,15:00,pinnacle,ladbrokes_uk,model
+2027-01-01 17:44,2027-01-02,Premier League,Nott'm Forest vs Fulham,1X2,Draw,3.6,0.26964947469968664,0.31281647371495613,15:00,pinnacle,unibet_uk,model
+2027-01-01 17:44,2027-01-02,Premier League,Nott'm Forest vs Fulham,1X2,Away,4.4,0.2137254218731053,0.2523411396248151,15:00,pinnacle,grosvenor,model
+2027-01-01 17:44,2027-01-02,Premier League,Nott'm Forest vs Fulham,O/U 2.5,Over 2.5,2.0,0.47363216875412,0.41973020040804293,15:00,pinnacle,casumo,model
+2027-01-01 17:44,2027-01-02,Premier League,Nott'm Forest vs Fulham,O/U 2.5,Under 2.5,1.81,0.5263678312458799,0.580269799591957,15:00,pinnacle,grosvenor,model
+2027-01-01 17:44,2027-01-02,Premier League,Nott'm Forest vs Fulham,BTTS,Yes,1.83,0.5134321942832581,0.4887300795879899,15:00,pinnacle,livescorebet,model
+2027-01-01 17:44,2027-01-02,Premier League,Nott'm Forest vs Fulham,BTTS,No,2.0,0.48656780571674196,0.5112699204120101,15:00,pinnacle,williamhill,model
+2027-01-01 17:44,2027-01-02,Premier League,Sunderland vs Hull,1X2,Home,2.05,0.4759488489877924,0.37843276728104147,15:00,pinnacle,unibet_uk,model
+2027-01-01 17:44,2027-01-02,Premier League,Sunderland vs Hull,1X2,Draw,3.3,0.2991488617926227,0.3226413556475485,15:00,pinnacle,grosvenor,model
+2027-01-01 17:44,2027-01-02,Premier League,Sunderland vs Hull,1X2,Away,4.2,0.224902289219585,0.29892587707141016,15:00,pinnacle,boylesports,model
+2027-01-01 17:44,2027-01-02,Premier League,Sunderland vs Hull,O/U 2.5,Over 2.5,2.3,0.4038296030855317,0.4062204350512494,15:00,average of UK books,leovegas,model
+2027-01-01 17:44,2027-01-02,Premier League,Sunderland vs Hull,O/U 2.5,Under 2.5,1.61,0.5961703969144685,0.5937795649487506,15:00,average of UK books,grosvenor,model
+2027-01-01 17:44,2027-01-02,Premier League,Sunderland vs Hull,BTTS,Yes,2.05,0.4506508749466496,0.48715316681127835,15:00,pinnacle,betway,model
+2027-01-01 17:44,2027-01-02,Premier League,Sunderland vs Hull,BTTS,No,1.8,0.5493491250533504,0.5128468331887216,15:00,pinnacle,skybet,model
+2027-01-01 17:44,2027-01-02,Premier League,Bournemouth vs Aston Villa,1X2,Home,2.25,0.44368089484845363,0.4461455988360212,17:30,pinnacle,betfred_uk,model
+2027-01-01 17:44,2027-01-02,Premier League,Bournemouth vs Aston Villa,1X2,Draw,3.75,0.25933754252128477,0.2674725987880238,17:30,pinnacle,unibet_uk,model
+2027-01-01 17:44,2027-01-02,Premier League,Bournemouth vs Aston Villa,1X2,Away,3.3,0.2969815626302616,0.28638180237595495,17:30,pinnacle,betfair_sb_uk,model
+2027-01-01 17:44,2027-01-02,Premier League,Bournemouth vs Aston Villa,O/U 2.5,Over 2.5,1.6,0.5969827586206897,0.5978591939350459,17:30,average of UK books,grosvenor,model
+2027-01-01 17:44,2027-01-02,Premier League,Bournemouth vs Aston Villa,O/U 2.5,Under 2.5,2.32,0.4030172413793104,0.40214080606495406,17:30,average of UK books,grosvenor,model
+2027-01-01 17:44,2027-01-02,Premier League,Bournemouth vs Aston Villa,BTTS,Yes,1.5,0.6431559030025394,0.629016700485693,17:30,pinnacle,betfred_uk,model
+2027-01-01 17:44,2027-01-02,Premier League,Bournemouth vs Aston Villa,BTTS,No,2.75,0.3568440969974606,0.3709832995143069,17:30,pinnacle,skybet,model
+2027-01-01 17:44,2027-01-02,Serie A,Cagliari vs Genoa,1X2,Home,2.8,0.349539382443394,0.3931183918661293,11:30,pinnacle,betfair_sb_uk,model
+2027-01-01 17:44,2027-01-02,Serie A,Cagliari vs Genoa,1X2,Draw,3.0,0.3168708145041392,0.2661755621439403,11:30,pinnacle,leovegas,model
+2027-01-01 17:44,2027-01-02,Serie A,Cagliari vs Genoa,1X2,Away,2.88,0.33358980305246677,0.34070604598993043,11:30,pinnacle,betfred_uk,model
+2027-01-01 17:44,2027-01-02,Serie A,Cagliari vs Genoa,O/U 2.5,Over 2.5,2.38,0.3875033884521551,0.4049632530980319,11:30,average of UK books,leovegas,model
+2027-01-01 17:44,2027-01-02,Serie A,Cagliari vs Genoa,O/U 2.5,Under 2.5,1.55,0.6124966115478448,0.5950367469019682,11:30,average of UK books,leovegas,model
+2027-01-01 17:44,2027-01-02,Serie A,Cagliari vs Genoa,BTTS,Yes,2.0,0.4878496597904741,0.45854962406254607,11:30,pinnacle,betfred_uk,model
+2027-01-01 17:44,2027-01-02,Serie A,Cagliari vs Genoa,BTTS,No,1.83,0.5121503402095259,0.541450375937454,11:30,pinnacle,betfair_sb_uk,model
+2027-01-01 17:44,2027-01-02,Serie A,Fiorentina vs Lazio,1X2,Home,3.5,0.2895963998510675,0.2959820363341987,14:00,pinnacle,grosvenor,model
+2027-01-01 17:44,2027-01-02,Serie A,Fiorentina vs Lazio,1X2,Draw,3.8,0.24308022118662012,0.22466224436606685,14:00,pinnacle,betway,model
+2027-01-01 17:44,2027-01-02,Serie A,Fiorentina vs Lazio,1X2,Away,2.05,0.46732337896231246,0.4793557192997346,14:00,pinnacle,leovegas,model
+2027-01-01 17:44,2027-01-02,Serie A,Fiorentina vs Lazio,O/U 2.5,Over 2.5,1.6,0.6024616916833279,0.5698460580878615,14:00,average of UK books,grosvenor,model
+2027-01-01 17:44,2027-01-02,Serie A,Fiorentina vs Lazio,O/U 2.5,Under 2.5,2.35,0.3975383083166722,0.4301539419121385,14:00,average of UK books,leovegas,model
+2027-01-01 17:44,2027-01-02,Serie A,Fiorentina vs Lazio,BTTS,Yes,1.53,0.6308768750629217,0.5812040863924268,14:00,pinnacle,williamhill,model
+2027-01-01 17:44,2027-01-02,Serie A,Fiorentina vs Lazio,BTTS,No,2.63,0.3691231249370784,0.4187959136075732,14:00,pinnacle,skybet,model
+2027-01-01 17:44,2027-01-02,Serie A,Torino vs Venezia,1X2,Home,2.3,0.4257496568967243,0.5325474499827579,14:00,pinnacle,leovegas,model
+2027-01-01 17:44,2027-01-02,Serie A,Torino vs Venezia,1X2,Draw,3.3,0.29587034250479377,0.22909680775568947,14:00,pinnacle,ladbrokes_uk,model
+2027-01-01 17:44,2027-01-02,Serie A,Torino vs Venezia,1X2,Away,3.4,0.278380000598482,0.23835574226155265,14:00,pinnacle,betfair_sb_uk,model
+2027-01-01 17:44,2027-01-02,Serie A,Torino vs Venezia,O/U 2.5,Over 2.5,2.0,0.4709793161671592,0.5013832912140358,14:00,pinnacle,casumo,model
+2027-01-01 17:44,2027-01-02,Serie A,Torino vs Venezia,O/U 2.5,Under 2.5,1.83,0.5290206838328408,0.4986167087859642,14:00,pinnacle,grosvenor,model
+2027-01-01 17:44,2027-01-02,Serie A,Torino vs Venezia,BTTS,Yes,1.8,0.540095159177782,0.5098017995187639,14:00,pinnacle,betway,model
+2027-01-01 17:44,2027-01-02,Serie A,Torino vs Venezia,BTTS,No,2.1,0.45990484082221816,0.490198200481236,14:00,pinnacle,paddypower,model
+2027-01-01 17:44,2027-01-02,Serie A,Roma vs Frosinone,1X2,Home,1.48,0.6654769378047423,0.6250513974577285,17:00,pinnacle,ladbrokes_uk,model
+2027-01-01 17:44,2027-01-02,Serie A,Roma vs Frosinone,1X2,Draw,5.5,0.16444902667969155,0.15482567437926623,17:00,pinnacle,unibet_uk,model
+2027-01-01 17:44,2027-01-02,Serie A,Roma vs Frosinone,1X2,Away,6.1,0.17007403551556632,0.22012292816300527,17:00,pinnacle,grosvenor,model
+2027-01-01 17:44,2027-01-02,Serie A,Roma vs Frosinone,O/U 2.5,Over 2.5,1.18,0.8246190126908111,0.8825609150474824,17:00,average of UK books,betsson,model
+2027-01-01 17:44,2027-01-02,Serie A,Roma vs Frosinone,O/U 2.5,Under 2.5,5.01,0.1753809873091891,0.11743908495251774,17:00,average of UK books,betsson,model
+2027-01-01 17:44,2027-01-02,Serie A,Roma vs Frosinone,BTTS,Yes,1.3,0.7509255450431921,0.8163812378342388,17:00,pinnacle,virginbet,model
+2027-01-01 17:44,2027-01-02,Serie A,Roma vs Frosinone,BTTS,No,3.75,0.24907445495680802,0.18361876216576123,17:00,pinnacle,williamhill,model
+2027-01-01 17:44,2027-01-02,Serie A,Monza vs Milan,1X2,Home,4.4,0.22248217160292855,0.31742066545839975,19:45,pinnacle,grosvenor,model
+2027-01-01 17:44,2027-01-02,Serie A,Monza vs Milan,1X2,Draw,3.75,0.25022928329245303,0.20956609770924264,19:45,pinnacle,unibet_uk,model
+2027-01-01 17:44,2027-01-02,Serie A,Monza vs Milan,1X2,Away,1.85,0.5272885451046184,0.4730132368323577,19:45,pinnacle,betfair_sb_uk,model
+2027-01-01 17:44,2027-01-02,Serie A,Monza vs Milan,O/U 2.5,Over 2.5,1.76,0.5408405293158669,0.6658969411496767,19:45,average of UK books,grosvenor,model
+2027-01-01 17:44,2027-01-02,Serie A,Monza vs Milan,O/U 2.5,Under 2.5,2.05,0.45915947068413315,0.3341030588503234,19:45,average of UK books,leovegas,model
+2027-01-01 17:44,2027-01-02,Serie A,Monza vs Milan,BTTS,Yes,1.73,0.5558748403575989,0.6599961026522055,19:45,pinnacle,betfred_uk,model
+2027-01-01 17:44,2027-01-02,Serie A,Monza vs Milan,BTTS,No,2.2,0.4441251596424011,0.3400038973477945,19:45,pinnacle,paddypower,model
+2027-01-01 17:44,2027-01-02,La Liga,Rayo Vallecano vs Ath Madrid,1X2,Home,5.0,0.1885797176693626,0.22712472713735346,13:00,pinnacle,betfred_uk,model
+2027-01-01 17:44,2027-01-02,La Liga,Rayo Vallecano vs Ath Madrid,1X2,Draw,4.0,0.2332704935604691,0.24500142531007166,13:00,pinnacle,betfred_uk,model
+2027-01-01 17:44,2027-01-02,La Liga,Rayo Vallecano vs Ath Madrid,1X2,Away,1.7,0.5781497887701684,0.5278738475525749,13:00,pinnacle,williamhill,model
+2027-01-01 17:44,2027-01-02,La Liga,Rayo Vallecano vs Ath Madrid,O/U 2.5,Over 2.5,1.68,0.5696876562615173,0.5730798442684025,13:00,average of UK books,leovegas,model
+2027-01-01 17:44,2027-01-02,La Liga,Rayo Vallecano vs Ath Madrid,O/U 2.5,Under 2.5,2.2,0.4303123437384827,0.4269201557315975,13:00,average of UK books,grosvenor,model
+2027-01-01 17:44,2027-01-02,La Liga,Rayo Vallecano vs Ath Madrid,BTTS,Yes,1.73,0.5547981823041968,0.5816160219557599,13:00,pinnacle,betfred_uk,model
+2027-01-01 17:44,2027-01-02,La Liga,Rayo Vallecano vs Ath Madrid,BTTS,No,2.2,0.44520181769580325,0.4183839780442401,13:00,pinnacle,williamhill,model
+2027-01-01 17:44,2027-01-02,La Liga,Levante vs Valencia,1X2,Home,2.65,0.3572637312304167,0.4302678728157718,15:15,pinnacle,unibet_uk,model
+2027-01-01 17:44,2027-01-02,La Liga,Levante vs Valencia,1X2,Draw,3.3,0.2958972736715075,0.2822607552670873,15:15,pinnacle,grosvenor,model
+2027-01-01 17:44,2027-01-02,La Liga,Levante vs Valencia,1X2,Away,2.75,0.3468389950980759,0.28747137191714095,15:15,pinnacle,betfred_uk,model
+2027-01-01 17:44,2027-01-02,La Liga,Levante vs Valencia,O/U 2.5,Over 2.5,2.0,0.4565194476652262,0.4718314543295284,15:15,pinnacle,leovegas,model
+2027-01-01 17:44,2027-01-02,La Liga,Levante vs Valencia,O/U 2.5,Under 2.5,1.85,0.5434805523347739,0.5281685456704717,15:15,pinnacle,grosvenor,model
+2027-01-01 17:44,2027-01-02,La Liga,Levante vs Valencia,BTTS,Yes,1.8,0.5269186249966351,0.5249366017784513,15:15,pinnacle,betway,model
+2027-01-01 17:44,2027-01-02,La Liga,Levante vs Valencia,BTTS,No,2.1,0.473081375003365,0.47506339822154875,15:15,pinnacle,skybet,model
+2027-01-01 17:44,2027-01-02,La Liga,Sociedad vs Osasuna,1X2,Home,1.67,0.5884286442216113,0.5241365438508064,17:30,pinnacle,unibet_uk,model
+2027-01-01 17:44,2027-01-02,La Liga,Sociedad vs Osasuna,1X2,Draw,4.25,0.219649362580413,0.23766808019250316,17:30,pinnacle,unibet_uk,model
+2027-01-01 17:44,2027-01-02,La Liga,Sociedad vs Osasuna,1X2,Away,5.1,0.19192199319797554,0.23819537595669055,17:30,pinnacle,grosvenor,model
+2027-01-01 17:44,2027-01-02,La Liga,Sociedad vs Osasuna,O/U 2.5,Over 2.5,1.62,0.5937498931591059,0.6139281098840165,17:30,average of UK books,grosvenor,model
+2027-01-01 17:44,2027-01-02,La Liga,Sociedad vs Osasuna,O/U 2.5,Under 2.5,2.3,0.40625010684089424,0.3860718901159835,17:30,average of UK books,leovegas,model
+2027-01-01 17:44,2027-01-02,La Liga,Sociedad vs Osasuna,BTTS,Yes,1.65,0.5948840594780077,0.6163948601091895,17:30,pinnacle,livescorebet,model
+2027-01-01 17:44,2027-01-02,La Liga,Sociedad vs Osasuna,BTTS,No,2.4,0.40511594052199223,0.3836051398908105,17:30,pinnacle,skybet,model
+2027-01-01 17:44,2027-01-02,La Liga,Espanol vs Barcelona,1X2,Home,15.0,0.053309089536109855,0.13795499958734414,20:00,pinnacle,grosvenor,model
+2027-01-01 17:44,2027-01-02,La Liga,Espanol vs Barcelona,1X2,Draw,9.0,0.1096097062501677,0.18816737307824974,20:00,pinnacle,betfair_sb_uk,model
+2027-01-01 17:44,2027-01-02,La Liga,Espanol vs Barcelona,1X2,Away,1.18,0.8370812042137226,0.6738776273344061,20:00,pinnacle,coral,model
+2027-01-01 17:44,2027-01-02,La Liga,Espanol vs Barcelona,O/U 2.5,Over 2.5,1.27,0.7631513992688086,0.6732766681201515,20:00,average of UK books,betsson,model
+2027-01-01 17:44,2027-01-02,La Liga,Espanol vs Barcelona,O/U 2.5,Under 2.5,3.82,0.2368486007311915,0.3267233318798485,20:00,average of UK books,betsson,model
+2027-01-01 17:44,2027-01-02,La Liga,Espanol vs Barcelona,BTTS,Yes,1.8,0.5509725016767271,0.5952772418755882,20:00,pinnacle,betway,model
+2027-01-01 17:44,2027-01-02,La Liga,Espanol vs Barcelona,BTTS,No,2.1,0.449027498323273,0.40472275812441183,20:00,pinnacle,williamhill,model
+2027-01-01 17:44,2027-01-02,Ligue 1,Brest vs Marseille,1X2,Home,2.75,0.3480065624300336,0.3606545528903964,16:00,pinnacle,betfair_sb_uk,model
+2027-01-01 17:44,2027-01-02,Ligue 1,Brest vs Marseille,1X2,Draw,3.6,0.2627264938181707,0.23506742307035897,16:00,pinnacle,coral,model
+2027-01-01 17:44,2027-01-02,Ligue 1,Brest vs Marseille,1X2,Away,2.48,0.3892669437517957,0.4042780240392447,16:00,pinnacle,grosvenor,model
+2027-01-01 17:44,2027-01-02,Ligue 1,Brest vs Marseille,O/U 2.5,Over 2.5,1.64,0.5765627860615553,0.6126839684187386,16:00,average of UK books,leovegas,model
+2027-01-01 17:44,2027-01-02,Ligue 1,Brest vs Marseille,O/U 2.5,Under 2.5,2.2,0.42343721393844463,0.3873160315812613,16:00,average of UK books,grosvenor,model
+2027-01-01 17:44,2027-01-02,Ligue 1,Brest vs Marseille,BTTS,Yes,1.57,0.6176681247282122,0.630542134906603,16:00,pinnacle,williamhill,model
+2027-01-01 17:44,2027-01-02,Ligue 1,Brest vs Marseille,BTTS,No,2.5,0.3823318752717879,0.369457865093397,16:00,pinnacle,skybet,model
+2027-01-01 17:44,2027-01-02,Ligue 1,Monaco vs Nice,1X2,Home,1.95,0.5062128269365748,0.5546921664965663,20:00,pinnacle,unibet_uk,model
+2027-01-01 17:44,2027-01-02,Ligue 1,Monaco vs Nice,1X2,Draw,3.8,0.24983624479592773,0.21835999654326352,20:00,pinnacle,coral,model
+2027-01-01 17:44,2027-01-02,Ligue 1,Monaco vs Nice,1X2,Away,3.9,0.2439509282674976,0.2269478369601702,20:00,pinnacle,betfair_sb_uk,model
+2027-01-01 17:44,2027-01-02,Ligue 1,Monaco vs Nice,O/U 2.5,Over 2.5,1.62,0.5873522532248242,0.6068653090093069,20:00,average of UK books,grosvenor,model
+2027-01-01 17:44,2027-01-02,Ligue 1,Monaco vs Nice,O/U 2.5,Under 2.5,2.25,0.4126477467751758,0.3931346909906931,20:00,average of UK books,leovegas,model
+2027-01-01 17:44,2027-01-02,Ligue 1,Monaco vs Nice,BTTS,Yes,1.57,0.6095473760181461,0.5946853675820253,20:00,pinnacle,williamhill,model
+2027-01-01 17:44,2027-01-02,Ligue 1,Monaco vs Nice,BTTS,No,2.4,0.3904526239818538,0.4053146324179748,20:00,pinnacle,paddypower,model
+2027-01-01 17:44,2027-01-02,Ligue 1,Toulouse vs Angers,1X2,Home,1.5,0.648840293616047,0.6482176363618501,20:00,pinnacle,coral,model
+2027-01-01 17:44,2027-01-02,Ligue 1,Toulouse vs Angers,1X2,Draw,4.5,0.20520486125213136,0.2076386595745858,20:00,pinnacle,leovegas,model
+2027-01-01 17:44,2027-01-02,Ligue 1,Toulouse vs Angers,1X2,Away,6.5,0.14595484513182178,0.144143704063564,20:00,pinnacle,betfair_sb_uk,model
+2027-01-01 17:44,2027-01-02,Ligue 1,Toulouse vs Angers,O/U 2.5,Over 2.5,1.6,0.5990123204218949,0.5229876126221557,20:00,average of UK books,leovegas,model
+2027-01-01 17:44,2027-01-02,Ligue 1,Toulouse vs Angers,O/U 2.5,Under 2.5,2.35,0.40098767957810516,0.4770123873778443,20:00,average of UK books,grosvenor,model
+2027-01-01 17:44,2027-01-02,Ligue 1,Toulouse vs Angers,BTTS,Yes,1.83,0.5269186249966351,0.4735206848651066,20:00,pinnacle,betway,model
+2027-01-01 17:44,2027-01-02,Ligue 1,Toulouse vs Angers,BTTS,No,2.1,0.473081375003365,0.5264793151348934,20:00,pinnacle,williamhill,model
+2027-01-01 17:44,2027-01-02,Ligue 1,Lorient vs Auxerre,1X2,Home,1.62,0.6000857697398747,0.5116204069841792,20:00,pinnacle,williamhill,model
+2027-01-01 17:44,2027-01-02,Ligue 1,Lorient vs Auxerre,1X2,Draw,3.9,0.23957009940181132,0.2628833520155644,20:00,pinnacle,unibet_uk,model
+2027-01-01 17:44,2027-01-02,Ligue 1,Lorient vs Auxerre,1X2,Away,6.0,0.16034413085831412,0.2254962410002564,20:00,pinnacle,paddypower,model
+2027-01-01 17:44,2027-01-02,Ligue 1,Lorient vs Auxerre,O/U 2.5,Over 2.5,2.0,0.46185214417258624,0.4224053269443726,20:00,pinnacle,leovegas,model
+2027-01-01 17:44,2027-01-02,Ligue 1,Lorient vs Auxerre,O/U 2.5,Under 2.5,1.81,0.5381478558274139,0.5775946730556274,20:00,pinnacle,grosvenor,model
+2027-01-01 17:44,2027-01-02,Ligue 1,Lorient vs Auxerre,BTTS,Yes,2.05,0.4517581475128645,0.454396574570925,20:00,pinnacle,coral,model
+2027-01-01 17:44,2027-01-02,Ligue 1,Lorient vs Auxerre,BTTS,No,1.8,0.5482418524871355,0.545603425429075,20:00,pinnacle,williamhill,model
+2027-01-01 17:44,2027-01-02,Ligue 1,Troyes vs Rennes,1X2,Home,3.7,0.2677618629579795,0.28563517369204333,20:00,pinnacle,betfair_sb_uk,model
+2027-01-01 17:44,2027-01-02,Ligue 1,Troyes vs Rennes,1X2,Draw,3.9,0.2439831480050414,0.2249021650952429,20:00,pinnacle,betfair_sb_uk,model
+2027-01-01 17:44,2027-01-02,Ligue 1,Troyes vs Rennes,1X2,Away,2.0,0.488254989036979,0.4894626612127138,20:00,pinnacle,coral,model
+2027-01-01 17:44,2027-01-02,Ligue 1,Troyes vs Rennes,O/U 2.5,Over 2.5,1.6,0.5932017543859649,0.631128831181487,20:00,average of UK books,grosvenor,model
+2027-01-01 17:44,2027-01-02,Ligue 1,Troyes vs Rennes,O/U 2.5,Under 2.5,2.28,0.40679824561403516,0.368871168818513,20:00,average of UK books,grosvenor,model
+2027-01-01 17:44,2027-01-02,Ligue 1,Troyes vs Rennes,BTTS,Yes,1.53,0.6301227954924453,0.6337187605791562,20:00,pinnacle,williamhill,model
+2027-01-01 17:44,2027-01-02,Ligue 1,Troyes vs Rennes,BTTS,No,2.55,0.3698772045075548,0.3662812394208438,20:00,pinnacle,paddypower,model
+2027-01-01 17:44,2027-01-03,Premier League,Chelsea vs Newcastle,1X2,Home,1.8,0.5399588355887015,0.48323630911917703,14:00,pinnacle,betfred_uk,model
+2027-01-01 17:44,2027-01-03,Premier League,Chelsea vs Newcastle,1X2,Draw,4.1,0.23744130687211068,0.2502906851867051,14:00,pinnacle,grosvenor,model
+2027-01-01 17:44,2027-01-03,Premier League,Chelsea vs Newcastle,1X2,Away,4.35,0.2225998575391879,0.26647300569411786,14:00,pinnacle,grosvenor,model
+2027-01-01 17:44,2027-01-03,Premier League,Chelsea vs Newcastle,O/U 2.5,Over 2.5,1.54,0.6205936920222634,0.6508084210307126,14:00,average of UK books,grosvenor,model
+2027-01-01 17:44,2027-01-03,Premier League,Chelsea vs Newcastle,O/U 2.5,Under 2.5,2.45,0.3794063079777365,0.34919157896928743,14:00,average of UK books,grosvenor,model
+2027-01-01 17:44,2027-01-03,Premier League,Chelsea vs Newcastle,BTTS,Yes,1.57,0.6140265464049608,0.6626667659837026,14:00,pinnacle,betway,model
+2027-01-01 17:44,2027-01-03,Premier League,Chelsea vs Newcastle,BTTS,No,2.5,0.3859734535950393,0.33733323401629745,14:00,pinnacle,williamhill,model
+2027-01-01 17:44,2027-01-03,Premier League,Man City vs Tottenham,1X2,Home,1.67,0.5751415803126626,0.558348036610581,16:30,pinnacle,betfred_uk,model
+2027-01-01 17:44,2027-01-03,Premier League,Man City vs Tottenham,1X2,Draw,4.25,0.22563599636348963,0.26776867421812345,16:30,pinnacle,unibet_uk,model
+2027-01-01 17:44,2027-01-03,Premier League,Man City vs Tottenham,1X2,Away,5.0,0.19922242332384765,0.17388328917129559,16:30,pinnacle,grosvenor,model
+2027-01-01 17:44,2027-01-03,Premier League,Man City vs Tottenham,O/U 2.5,Over 2.5,1.55,0.6098146877144819,0.49672631734906747,16:30,average of UK books,leovegas,model
+2027-01-01 17:44,2027-01-03,Premier League,Man City vs Tottenham,O/U 2.5,Under 2.5,2.35,0.3901853122855182,0.5032736826509325,16:30,average of UK books,leovegas,model
+2027-01-01 17:44,2027-01-03,Premier League,Man City vs Tottenham,BTTS,Yes,1.6,0.5791368804241737,0.5093153709128839,16:30,pinnacle,betway,model
+2027-01-01 17:44,2027-01-03,Premier League,Man City vs Tottenham,BTTS,No,2.35,0.4208631195758264,0.49068462908711613,16:30,pinnacle,livescorebet,model
+2027-01-01 17:44,2027-01-03,Serie A,Inter vs Sassuolo,1X2,Home,1.25,0.7887204761264547,0.7830718085538342,11:30,pinnacle,unibet_uk,model
+2027-01-01 17:44,2027-01-03,Serie A,Inter vs Sassuolo,1X2,Draw,7.5,0.12315313647424979,0.1185063785565062,11:30,pinnacle,betfair_sb_uk,model
+2027-01-01 17:44,2027-01-03,Serie A,Inter vs Sassuolo,1X2,Away,11.0,0.08812638739929568,0.09842181288965958,11:30,pinnacle,betfred_uk,model
+2027-01-01 17:44,2027-01-03,Serie A,Inter vs Sassuolo,O/U 2.5,Over 2.5,1.32,0.7325073531741078,0.8055249620837059,11:30,average of UK books,betsson,model
+2027-01-01 17:44,2027-01-03,Serie A,Inter vs Sassuolo,O/U 2.5,Under 2.5,3.42,0.26749264682589236,0.19447503791629406,11:30,average of UK books,betsson,model
+2027-01-01 17:44,2027-01-03,Serie A,Inter vs Sassuolo,BTTS,Yes,1.73,0.5537114620259963,0.642051914248219,11:30,pinnacle,virginbet,model
+2027-01-01 17:44,2027-01-03,Serie A,Inter vs Sassuolo,BTTS,No,2.1,0.4462885379740037,0.35794808575178105,11:30,pinnacle,williamhill,model
+2027-01-01 17:44,2027-01-03,Serie A,Udinese vs Atalanta,1X2,Home,3.4,0.2743208919057083,0.32607658592431665,14:00,pinnacle,betfred_uk,model
+2027-01-01 17:44,2027-01-03,Serie A,Udinese vs Atalanta,1X2,Draw,3.7,0.25845028314642315,0.2199033538599603,14:00,pinnacle,coral,model
+2027-01-01 17:44,2027-01-03,Serie A,Udinese vs Atalanta,1X2,Away,2.1,0.46722882494786866,0.4540200602157231,14:00,pinnacle,unibet_uk,model
+2027-01-01 17:44,2027-01-03,Serie A,Udinese vs Atalanta,O/U 2.5,Over 2.5,1.62,0.5883487654320988,0.6119565565377808,14:00,average of UK books,grosvenor,model
+2027-01-01 17:44,2027-01-03,Serie A,Udinese vs Atalanta,O/U 2.5,Under 2.5,2.25,0.41165123456790126,0.3880434434622192,14:00,average of UK books,leovegas,model
+2027-01-01 17:44,2027-01-03,Serie A,Udinese vs Atalanta,BTTS,Yes,1.57,0.6140265464049608,0.6194578721586916,14:00,pinnacle,betway,model
+2027-01-01 17:44,2027-01-03,Serie A,Udinese vs Atalanta,BTTS,No,2.5,0.3859734535950393,0.38054212784130836,14:00,pinnacle,williamhill,model
+2027-01-01 17:44,2027-01-03,Serie A,Como vs Lecce,1X2,Home,1.28,0.7760559457033934,0.7171228292447052,14:00,pinnacle,coral,model
+2027-01-01 17:44,2027-01-03,Serie A,Como vs Lecce,1X2,Draw,6.5,0.1403035436850692,0.1789541586188559,14:00,pinnacle,betway,model
+2027-01-01 17:44,2027-01-03,Serie A,Como vs Lecce,1X2,Away,11.0,0.08364051061153721,0.10392301213643901,14:00,pinnacle,betfred_uk,model
+2027-01-01 17:44,2027-01-03,Serie A,Como vs Lecce,O/U 2.5,Over 2.5,1.48,0.6517105205143161,0.49016576717590543,14:00,average of UK books,betsson,model
+2027-01-01 17:44,2027-01-03,Serie A,Como vs Lecce,O/U 2.5,Under 2.5,2.69,0.348289479485684,0.5098342328240946,14:00,average of UK books,betsson,model
+2027-01-01 17:44,2027-01-03,Serie A,Como vs Lecce,BTTS,Yes,1.95,0.48370804822417734,0.38676197901327675,14:00,pinnacle,coral,model
+2027-01-01 17:44,2027-01-03,Serie A,Como vs Lecce,BTTS,No,1.95,0.5162919517758228,0.6132380209867232,14:00,pinnacle,williamhill,model
+2027-01-01 17:44,2027-01-03,Serie A,Parma vs Napoli,1X2,Home,7.5,0.12400409807756832,0.16671955070949046,17:00,pinnacle,betfred_uk,model
+2027-01-01 17:44,2027-01-03,Serie A,Parma vs Napoli,1X2,Draw,5.0,0.19148751433472283,0.230968526214401,17:00,pinnacle,betfred_uk,model
+2027-01-01 17:44,2027-01-03,Serie A,Parma vs Napoli,1X2,Away,1.44,0.6845083875877088,0.6023119230761086,17:00,pinnacle,coral,model
+2027-01-01 17:44,2027-01-03,Serie A,Parma vs Napoli,O/U 2.5,Over 2.5,1.62,0.5838945005611673,0.41150214851596933,17:00,average of UK books,leovegas,model
+2027-01-01 17:44,2027-01-03,Serie A,Parma vs Napoli,O/U 2.5,Under 2.5,2.25,0.4161054994388328,0.5884978514840307,17:00,average of UK books,grosvenor,model
+2027-01-01 17:44,2027-01-03,Serie A,Parma vs Napoli,BTTS,Yes,1.88,0.5013493091537133,0.39872437509054204,17:00,pinnacle,betway,model
+2027-01-01 17:44,2027-01-03,Serie A,Parma vs Napoli,BTTS,No,2.0,0.4986506908462866,0.601275624909458,17:00,pinnacle,williamhill,model
+2027-01-01 17:44,2027-01-03,Serie A,Bologna vs Juventus,1X2,Home,3.9,0.23507456639906285,0.2849991257723345,19:45,pinnacle,unibet_uk,model
+2027-01-01 17:44,2027-01-03,Serie A,Bologna vs Juventus,1X2,Draw,3.4,0.2794631885442068,0.2474418639159861,19:45,pinnacle,unibet_uk,model
+2027-01-01 17:44,2027-01-03,Serie A,Bologna vs Juventus,1X2,Away,2.0,0.4854622450567303,0.4675590103116793,19:45,pinnacle,sport888,model
+2027-01-01 17:44,2027-01-03,Serie A,Bologna vs Juventus,O/U 2.5,Over 2.5,2.16,0.44348269093030945,0.45910673384455003,19:45,average of UK books,grosvenor,model
+2027-01-01 17:44,2027-01-03,Serie A,Bologna vs Juventus,O/U 2.5,Under 2.5,1.73,0.5565173090696907,0.54089326615545,19:45,average of UK books,leovegas,model
+2027-01-01 17:44,2027-01-03,Serie A,Bologna vs Juventus,BTTS,Yes,1.91,0.5121503402095259,0.49284498288725737,19:45,pinnacle,coral,model
+2027-01-01 17:44,2027-01-03,Serie A,Bologna vs Juventus,BTTS,No,1.95,0.4878496597904741,0.5071550171127426,19:45,pinnacle,williamhill,model
+2027-01-01 17:44,2027-01-03,La Liga,Villarreal vs Sevilla,1X2,Home,1.91,0.5139253734253343,0.5573138059795048,13:00,pinnacle,williamhill,model
+2027-01-01 17:44,2027-01-03,La Liga,Villarreal vs Sevilla,1X2,Draw,4.0,0.23922303287136387,0.23831384469557618,13:00,pinnacle,betfair_sb_uk,model
+2027-01-01 17:44,2027-01-03,La Liga,Villarreal vs Sevilla,1X2,Away,3.8,0.24685159370330176,0.20437234932491896,13:00,pinnacle,betfair_sb_uk,model
+2027-01-01 17:44,2027-01-03,La Liga,Villarreal vs Sevilla,O/U 2.5,Over 2.5,1.56,0.607746863066012,0.574442980015044,13:00,average of UK books,grosvenor,model
+2027-01-01 17:44,2027-01-03,La Liga,Villarreal vs Sevilla,O/U 2.5,Under 2.5,2.35,0.39225313693398806,0.42555701998495593,13:00,average of UK books,grosvenor,model
+2027-01-01 17:44,2027-01-03,La Liga,Villarreal vs Sevilla,BTTS,Yes,1.53,0.625730251460503,0.5714357191035964,13:00,pinnacle,betway,model
+2027-01-01 17:44,2027-01-03,La Liga,Villarreal vs Sevilla,BTTS,No,2.5,0.37426974853949707,0.42856428089640364,13:00,pinnacle,betfred_uk,model
+2027-01-01 17:44,2027-01-03,La Liga,Real Madrid vs Getafe,1X2,Home,1.1,0.9039896660442095,0.7755305993110609,15:15,pinnacle,unibet_uk,model
+2027-01-01 17:44,2027-01-03,La Liga,Real Madrid vs Getafe,1X2,Draw,13.0,0.06563136620052551,0.167835628387733,15:15,pinnacle,paddypower,model
+2027-01-01 17:44,2027-01-03,La Liga,Real Madrid vs Getafe,1X2,Away,26.0,0.030378967755265142,0.0566337723012061,15:15,pinnacle,betfair_sb_uk,model
+2027-01-01 17:44,2027-01-03,La Liga,Real Madrid vs Getafe,O/U 2.5,Over 2.5,1.31,0.7394585476231675,0.5080938548029921,15:15,average of UK books,betsson,model
+2027-01-01 17:44,2027-01-03,La Liga,Real Madrid vs Getafe,O/U 2.5,Under 2.5,3.51,0.26054145237683246,0.49190614519700787,15:15,average of UK books,betsson,model
+2027-01-01 17:44,2027-01-03,La Liga,Real Madrid vs Getafe,BTTS,Yes,2.5,0.37662254208970575,0.3383599618273264,15:15,pinnacle,betfair_sb_uk,model
+2027-01-01 17:44,2027-01-03,La Liga,Real Madrid vs Getafe,BTTS,No,1.6,0.6233774579102943,0.6616400381726736,15:15,pinnacle,williamhill,model
+2027-01-01 17:44,2027-01-03,La Liga,Santander vs Ath Bilbao,1X2,Home,4.4,0.22620049478389287,0.3276048797275455,17:30,pinnacle,grosvenor,model
+2027-01-01 17:44,2027-01-03,La Liga,Santander vs Ath Bilbao,1X2,Draw,4.5,0.20876370202771988,0.2319244998664427,17:30,pinnacle,betfair_sb_uk,model
+2027-01-01 17:44,2027-01-03,La Liga,Santander vs Ath Bilbao,1X2,Away,1.73,0.5650358031883872,0.4404706204060118,17:30,pinnacle,williamhill,model
+2027-01-01 17:44,2027-01-03,La Liga,Santander vs Ath Bilbao,O/U 2.5,Over 2.5,1.42,0.6797313514005998,0.6943356377635113,17:30,average of UK books,betsson,model
+2027-01-01 17:44,2027-01-03,La Liga,Santander vs Ath Bilbao,O/U 2.5,Under 2.5,2.91,0.32026864859940013,0.30566436223648874,17:30,average of UK books,betsson,model
+2027-01-01 17:44,2027-01-03,La Liga,Santander vs Ath Bilbao,BTTS,Yes,1.48,0.6693889897156684,0.6982272504651378,17:30,pinnacle,coral,model
+2027-01-01 17:44,2027-01-03,La Liga,Santander vs Ath Bilbao,BTTS,No,2.8,0.3306110102843316,0.3017727495348623,17:30,pinnacle,betfair_sb_uk,model
+2027-01-01 17:44,2027-01-03,La Liga,Málaga vs Elche CF,1X2,Home,2.5,0.3848967433755938,0.442735630852992,17:30,pinnacle,betfred_uk,model
+2027-01-01 17:44,2027-01-03,La Liga,Málaga vs Elche CF,1X2,Draw,3.6,0.266768619785333,0.2716689301000394,17:30,pinnacle,coral,model
+2027-01-01 17:44,2027-01-03,La Liga,Málaga vs Elche CF,1X2,Away,2.88,0.34833463683907323,0.28559543904696866,17:30,pinnacle,betfair_sb_uk,model
+2027-01-01 17:44,2027-01-03,La Liga,Málaga vs Elche CF,O/U 2.5,Over 2.5,1.77,0.5431094536902115,0.5111687908695972,17:30,average of UK books,grosvenor,model
+2027-01-01 17:44,2027-01-03,La Liga,Málaga vs Elche CF,O/U 2.5,Under 2.5,2.08,0.45689054630978865,0.4888312091304028,17:30,average of UK books,leovegas,model
+2027-01-01 17:44,2027-01-03,La Liga,Málaga vs Elche CF,BTTS,Yes,1.6,0.5976715111736209,0.5543530025622813,17:30,pinnacle,livescorebet,model
+2027-01-01 17:44,2027-01-03,La Liga,Málaga vs Elche CF,BTTS,No,2.4,0.402328488826379,0.4456469974377188,17:30,pinnacle,paddypower,model
+2027-01-01 17:44,2027-01-03,La Liga,Celta vs La Coruna,1X2,Home,1.95,0.5001911451732902,0.48796216784083135,20:00,pinnacle,coral,model
+2027-01-01 17:44,2027-01-03,La Liga,Celta vs La Coruna,1X2,Draw,3.5,0.2686343009312535,0.2758948680197066,20:00,pinnacle,betfred_uk,model
+2027-01-01 17:44,2027-01-03,La Liga,Celta vs La Coruna,1X2,Away,4.2,0.23117455389545635,0.23614296413946198,20:00,pinnacle,betfred_uk,model
+2027-01-01 17:44,2027-01-03,La Liga,Celta vs La Coruna,O/U 2.5,Over 2.5,2.02,0.4607237307218979,0.46341259220613695,20:00,pinnacle,grosvenor,model
+2027-01-01 17:44,2027-01-03,La Liga,Celta vs La Coruna,O/U 2.5,Under 2.5,1.77,0.5392762692781022,0.536587407793863,20:00,pinnacle,leovegas,model
+2027-01-01 17:44,2027-01-03,La Liga,Celta vs La Coruna,BTTS,Yes,1.91,0.5040481459491554,0.50391258902616,20:00,pinnacle,betway,model
+2027-01-01 17:44,2027-01-03,La Liga,Celta vs La Coruna,BTTS,No,2.0,0.49595185405084474,0.49608741097384,20:00,pinnacle,williamhill,model
+2027-01-01 17:44,2027-01-03,Ligue 1,Le Mans vs Lyon,1X2,Home,3.8,0.2521359177719529,0.314746910458783,14:00,pinnacle,betfair_sb_uk,model
+2027-01-01 17:44,2027-01-03,Ligue 1,Le Mans vs Lyon,1X2,Draw,3.6,0.2642333193791347,0.24996558810139843,14:00,pinnacle,betfair_sb_uk,model
+2027-01-01 17:44,2027-01-03,Ligue 1,Le Mans vs Lyon,1X2,Away,2.0,0.48363076284891254,0.4352875014398186,14:00,pinnacle,coral,model
+2027-01-01 17:44,2027-01-03,Ligue 1,Le Mans vs Lyon,O/U 2.5,Over 2.5,1.88,0.496034683303373,0.5300558837143515,14:00,pinnacle,leovegas,model
+2027-01-01 17:44,2027-01-03,Ligue 1,Le Mans vs Lyon,O/U 2.5,Under 2.5,1.88,0.5039653166966269,0.4699441162856485,14:00,pinnacle,leovegas,model
+2027-01-01 17:44,2027-01-03,Ligue 1,Le Mans vs Lyon,BTTS,Yes,1.75,0.5389449935539321,0.5626455680070942,14:00,pinnacle,coral,model
+2027-01-01 17:44,2027-01-03,Ligue 1,Le Mans vs Lyon,BTTS,No,2.05,0.46105500644606795,0.4373544319929058,14:00,pinnacle,williamhill,model
+2027-01-01 17:44,2027-01-03,Ligue 1,Paris FC vs Le Havre,1X2,Home,1.36,0.7301239727232676,0.5987965774123946,16:15,pinnacle,coral,model
+2027-01-01 17:44,2027-01-03,Ligue 1,Paris FC vs Le Havre,1X2,Draw,5.5,0.16852498857997342,0.23008175437941716,16:15,pinnacle,betfair_sb_uk,model
+2027-01-01 17:44,2027-01-03,Ligue 1,Paris FC vs Le Havre,1X2,Away,8.5,0.10135103869675899,0.17112166820818833,16:15,pinnacle,grosvenor,model
+2027-01-01 17:44,2027-01-03,Ligue 1,Paris FC vs Le Havre,O/U 2.5,Over 2.5,1.53,0.6308337110138271,0.47986710575398384,16:15,average of UK books,betsson,model
+2027-01-01 17:44,2027-01-03,Ligue 1,Paris FC vs Le Havre,O/U 2.5,Under 2.5,2.54,0.3691662889861728,0.5201328942460162,16:15,average of UK books,betsson,model
+2027-01-01 17:44,2027-01-03,Ligue 1,Paris FC vs Le Havre,BTTS,Yes,1.87,0.5188172043010753,0.4652213752582447,16:15,pinnacle,betfair_sb_uk,model
+2027-01-01 17:44,2027-01-03,Ligue 1,Paris FC vs Le Havre,BTTS,No,2.0,0.48118279569892475,0.5347786247417554,16:15,pinnacle,williamhill,model
+2027-01-01 17:44,2027-01-03,Ligue 1,Lille vs Strasbourg,1X2,Home,1.91,0.5160381399880367,0.5033482308756793,16:15,pinnacle,coral,model
+2027-01-01 17:44,2027-01-03,Ligue 1,Lille vs Strasbourg,1X2,Draw,3.6,0.2586788167820592,0.24021992768197917,16:15,pinnacle,unibet_uk,model
+2027-01-01 17:44,2027-01-03,Ligue 1,Lille vs Strasbourg,1X2,Away,4.2,0.22528304322990408,0.25643184144234155,16:15,pinnacle,paddypower,model
+2027-01-01 17:44,2027-01-03,Ligue 1,Lille vs Strasbourg,O/U 2.5,Over 2.5,1.85,0.5039653166966269,0.5374806935026033,16:15,pinnacle,casumo,model
+2027-01-01 17:44,2027-01-03,Ligue 1,Lille vs Strasbourg,O/U 2.5,Under 2.5,1.95,0.496034683303373,0.46251930649739675,16:15,pinnacle,grosvenor,model
+2027-01-01 17:44,2027-01-03,Ligue 1,Lille vs Strasbourg,BTTS,Yes,1.8,0.5362318840579711,0.5540790288977437,16:15,pinnacle,betfair_sb_uk,model
+2027-01-01 17:44,2027-01-03,Ligue 1,Lille vs Strasbourg,BTTS,No,2.06,0.46376811594202905,0.44592097110225626,16:15,pinnacle,livescorebet,model
+2027-01-01 17:44,2027-01-03,Ligue 1,Lens vs Paris SG,1X2,Home,4.8,0.18697927120960858,0.3108075518363121,19:45,pinnacle,coral,model
+2027-01-01 17:44,2027-01-03,Ligue 1,Lens vs Paris SG,1X2,Draw,4.6,0.20191729381490023,0.2303504901843007,19:45,pinnacle,betfair_sb_uk,model
+2027-01-01 17:44,2027-01-03,Ligue 1,Lens vs Paris SG,1X2,Away,1.62,0.6111034349754912,0.45884195797938726,19:45,pinnacle,williamhill,model
+2027-01-01 17:44,2027-01-03,Ligue 1,Lens vs Paris SG,O/U 2.5,Over 2.5,1.44,0.6701690057674881,0.6197896922267206,19:45,average of UK books,betsson,model
+2027-01-01 17:44,2027-01-03,Ligue 1,Lens vs Paris SG,O/U 2.5,Under 2.5,2.83,0.32983099423251194,0.3802103077732794,19:45,average of UK books,betsson,model
+2027-01-01 17:44,2027-01-03,Ligue 1,Lens vs Paris SG,BTTS,Yes,1.53,0.6301227954924453,0.6304329980879749,19:45,pinnacle,betway,model
+2027-01-01 17:44,2027-01-03,Ligue 1,Lens vs Paris SG,BTTS,No,2.75,0.3698772045075548,0.3695670019120251,19:45,pinnacle,williamhill,model
